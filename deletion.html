@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bodhi — Veri Silme Talebi / Data Deletion Request</title>
+  <meta name="description" content="Bodhi: User Data & Account Deletion Instructions according to Google Play Developer Policy.">
+  <style>
+    :root {
+      --bg: #0C0A09;
+      --card-bg: #171513;
+      --card-border: rgba(205, 170, 95, 0.22);
+      --gold: #CDAA5F;
+      --gold-light: #EBD6A7;
+      --text: #F3F4F6;
+      --text-muted: #9CA3AF;
+      --danger: #EF4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: radial-gradient(circle at 50% 0%, #261E16 0%, #0C0A09 85%);
+      border-bottom: 1px solid var(--card-border);
+      padding: 36px 20px 24px;
+      text-align: center;
+    }
+    .brand {
+      font-family: Georgia, serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 3px;
+      text-decoration: none;
+    }
+    .tagline { color: var(--text-muted); font-size: 0.95rem; margin-top: 6px; }
+    nav.subnav { margin-top: 18px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    nav.subnav a { color: var(--gold); text-decoration: none; font-size: 0.9rem; border: 1px solid var(--card-border); padding: 6px 14px; border-radius: 16px; transition: all 0.2s; }
+    nav.subnav a:hover, nav.subnav a.active { background: var(--gold); color: #0C0A09; }
+    main { flex: 1; max-width: 880px; width: 100%; margin: 32px auto; padding: 0 20px 60px; }
+    .card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px; padding: 36px; box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+    h1 { font-family: Georgia, serif; font-size: 2rem; color: var(--gold); margin-bottom: 8px; border-bottom: 1px solid var(--card-border); padding-bottom: 14px; }
+    h2 { font-family: Georgia, serif; font-size: 1.35rem; color: var(--gold-light); margin-top: 30px; margin-bottom: 12px; }
+    p { margin-bottom: 14px; color: #D1D5DB; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 6px; color: var(--gold-light); font-family: monospace; }
+    .badge-google { display: inline-block; padding: 5px 12px; border-radius: 14px; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.5); color: #34D399; margin-bottom: 16px; }
+    .info-box { background: rgba(205, 170, 95, 0.08); border-left: 4px solid var(--gold); padding: 16px 20px; border-radius: 0 12px 12px 0; margin: 20px 0; }
+    .step-list { list-style: none; counter-reset: steps; margin: 20px 0; padding-left: 0; }
+    .step-list li { counter-increment: steps; position: relative; padding-left: 46px; margin-bottom: 18px; }
+    .step-list li::before { content: counter(steps); position: absolute; left: 0; top: 0; width: 32px; height: 32px; background: var(--gold); color: #0C0A09; font-weight: 700; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; }
+    .contact-card { background: linear-gradient(135deg, rgba(205, 170, 95, 0.1) 0%, rgba(23, 21, 19, 0.8) 100%); border: 1px solid var(--gold); border-radius: 16px; padding: 24px; text-align: center; margin-top: 24px; }
+    .contact-btn { display: inline-block; margin-top: 14px; background: var(--gold); color: #0C0A09; font-weight: 700; padding: 10px 26px; border-radius: 24px; text-decoration: none; }
+    footer { background: #080706; border-top: 1px solid var(--card-border); text-align: center; padding: 28px 20px; color: var(--text-muted); font-size: 0.88rem; }
+    footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand">BODHI</a>
+    <div class="tagline">Mindfulness, Somatic Movement & Dharma Contemplation</div>
+    <nav class="subnav">
+      <a href="privacy.html">Gizlilik (Privacy)</a>
+      <a href="terms.html">Koşullar (Terms)</a>
+      <a href="deletion.html" class="active">Veri Silme (Deletion)</a>
+      <a href="support.html">Destek (Support)</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <span class="badge-google">Google Play Data Safety Standard</span>
+      <h1>Veri Silme Yönergeleri / Data Deletion Instructions</h1>
+      <p><strong>Google Play Uyumluluk Beyanı:</strong> User Data Deletion & Privacy Policy</p>
+
+      <div class="info-box">
+        <strong>Özet / Summary:</strong> Bodhi is an <strong>account-free and offline-first</strong> app. All journal reflections, promises, favorites, and settings are stored locally on your device in secure sandbox storage, not on remote cloud servers.
+      </div>
+
+      <h2>1. Uygulama İçinden Kalıcı Silme (In-App Purge)</h2>
+      <p>Tüm yansıma ve uygulama verilerinizi tek tıkla silmek için:</p>
+      <ol class="step-list">
+        <li>Bodhi uygulamasını açın.</li>
+        <li>Alt menüdeki <strong>Benim (Me)</strong> sekmesine dokunun.</li>
+        <li><strong>Ayarlar (Settings)</strong> bölümünü açın.</li>
+        <li>En alttaki <strong>Verileri Sıfırla (Reset Data)</strong> butonuna dokunarak onaylayın.</li>
+      </ol>
+      <p>Bu işlem kapsamlı bir veri imhası gerçekleştirir:</p>
+      <ul style="margin: 12px 0 16px 24px; color: #D1D5DB;">
+        <li>Tüm AES-256 şifreli Hive veritabanı kutuları (<code>journal_store_v1</code>, <code>promises_store_v1</code>, <code>journey_progress_store_v1</code>, <code>streak_store_v1</code>, <code>session_runs_v1</code>, <code>bodhi_tour_state_v1</code>, <code>daily_plans_v1</code>, <code>glossary_favorites</code>, <code>hive_migration_backup_v1</code>, <code>migration_meta_v1</code>, <code>encryption_meta_v1</code>) kalıcı olarak silinir.</li>
+        <li>Tüm SharedPreferences kullanıcı tercihleri ve tema ayarları sıfırlanır.</li>
+        <li>Android ana ekran widget'ı önbelleği ve anlık durum verileri temizlenir.</li>
+        <li>İçerik öneri geri bildirimleri (recommendation feedback) ve geçici dışa aktarma (export) dosyaları tamamen temizlenir.</li>
+        <li>Arka planda çalan sesler durdurulur, tüm planlı hatırlatıcı bildirimleri iptal edilir ve uygulama durumu baştan başlatılır.</li>
+        <li><strong>Satın Alma Kayıtları Korunur:</strong> Google Play Store ve RevenueCat üzerindeki lisans kayıtlarınız silinmez; yalnızca yerel önbellek temizlenir. "Satın Alımları Geri Yükle" seçeneğiyle Premium haklarınızı her zaman yeniden etkinleştirebilirsiniz.</li>
+      </ul>
+      <p>Silme işlemi sırasında herhangi bir depolama biriminde hata oluşması durumunda kullanıcıya yanıltıcı başarı mesajı gösterilmez; temizlenen ve temizlenemeyen depolar şeffafça raporlanır.</p>
+
+      <h2>2. Uygulamayı Kaldırarak Silme (Uninstall)</h2>
+      <p>Bodhi harici bir sunucuda profil tutmadığı için, uygulamayı Android cihazınızdan kaldırmanız durumunda tüm yerel veriler işletim sistemi tarafından silinir.</p>
+
+      <h2>3. Manuel Destek Talebi (Web Request)</h2>
+      <p>RevenueCat’teki satın alma doğrulama verileriniz için silme başvurusu yapmak üzere destek ekibine yazın. Google Play hesabınızdaki kayıtlar Google tarafından yönetilir. Günlük, yedek dosyası veya kart bilgisi göndermeyin.</p>
+      <div class="contact-card">
+        <h3>Veri Silme Destek / Data Deletion Support</h3>
+        <p>E-posta: <code>bodhi.mindfulness.app@gmail.com</code></p>
+        <p>Konu: <code>[Veri Silme] Bodhi Talep</code></p>
+        <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Data%20Deletion%20Request" class="contact-btn">E-posta ile Talep Gönder</a>
+      </div>
+      <section lang="en" id="english">
+        <h2>Data Deletion in English</h2>
+        <p>In Bodhi, open Me → Settings → Data Management &amp; Backup and select Reset Data. The app reports any local storage it could not clear. Copies previously shared with another app or saved outside Bodhi can be deleted from that app or folder.</p>
+        <p>To request deletion of purchase-verification data held through RevenueCat, <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Data%20Deletion%20Request">email Bodhi support</a>. Keep journal content, backup files and payment card details out of your request. Google manages purchase records on your Google Play account.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      <a href="privacy.html">Privacy Policy</a> | 
+      <a href="terms.html">Terms of Service</a> | 
+      <a href="deletion.html">Data Deletion</a> | 
+      <a href="support.html">Support</a>
+    </p>
+    <p style="margin-top: 8px;">&copy; 2026 Bodhi. All rights reserved.</p>
+  </footer>
+</body>
+</html>

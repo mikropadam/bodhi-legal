@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bodhi — Destek & Yardım Merkezi / Support</title>
+  <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Support, FAQ & Contact.">
+  <style>
+    :root {
+      --bg: #0C0A09;
+      --card-bg: #171513;
+      --card-border: rgba(205, 170, 95, 0.22);
+      --gold: #CDAA5F;
+      --gold-light: #EBD6A7;
+      --text: #F3F4F6;
+      --text-muted: #9CA3AF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: radial-gradient(circle at 50% 0%, #261E16 0%, #0C0A09 85%);
+      border-bottom: 1px solid var(--card-border);
+      padding: 36px 20px 24px;
+      text-align: center;
+    }
+    .brand {
+      font-family: Georgia, serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 3px;
+      text-decoration: none;
+    }
+    .tagline { color: var(--text-muted); font-size: 0.95rem; margin-top: 6px; }
+    nav.subnav { margin-top: 18px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    nav.subnav a { color: var(--gold); text-decoration: none; font-size: 0.9rem; border: 1px solid var(--card-border); padding: 6px 14px; border-radius: 16px; transition: all 0.2s; }
+    nav.subnav a:hover, nav.subnav a.active { background: var(--gold); color: #0C0A09; }
+    main { flex: 1; max-width: 880px; width: 100%; margin: 32px auto; padding: 0 20px 60px; }
+    .card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px; padding: 36px; box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+    h1 { font-family: Georgia, serif; font-size: 2rem; color: var(--gold); margin-bottom: 8px; border-bottom: 1px solid var(--card-border); padding-bottom: 14px; }
+    h2 { font-family: Georgia, serif; font-size: 1.35rem; color: var(--gold-light); margin-top: 30px; margin-bottom: 12px; }
+    p { margin-bottom: 14px; color: #D1D5DB; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 6px; color: var(--gold-light); font-family: monospace; }
+    .faq-item { border-bottom: 1px solid var(--card-border); padding: 18px 0; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q { font-weight: 600; color: var(--gold-light); font-size: 1.05rem; margin-bottom: 6px; }
+    .contact-card { background: linear-gradient(135deg, rgba(205, 170, 95, 0.1) 0%, rgba(23, 21, 19, 0.8) 100%); border: 1px solid var(--gold); border-radius: 16px; padding: 24px; text-align: center; margin-top: 24px; }
+    .contact-btn { display: inline-block; margin-top: 14px; background: var(--gold); color: #0C0A09; font-weight: 700; padding: 10px 26px; border-radius: 24px; text-decoration: none; }
+    footer { background: #080706; border-top: 1px solid var(--card-border); text-align: center; padding: 28px 20px; color: var(--text-muted); font-size: 0.88rem; }
+    footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand">BODHI</a>
+    <div class="tagline">Mindfulness, Somatic Movement & Dharma Contemplation</div>
+    <nav class="subnav">
+      <a href="privacy.html">Gizlilik (Privacy)</a>
+      <a href="terms.html">Koşullar (Terms)</a>
+      <a href="deletion.html">Veri Silme (Deletion)</a>
+      <a href="support.html" class="active">Destek (Support)</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="card">
+      <h1>Destek & Yardım Merkezi / Support Center</h1>
+      <p>Bodhi uygulaması ile ilgili her türlü soru, öneri ve geri bildirim için buradayız.</p>
+
+      <h2>Sıkça Sorulan Sorular / FAQ</h2>
+      <div class="faq-item">
+        <div class="faq-q">Bildirim zilleri veya hatırlatıcılar zamanında çalmıyor?</div>
+        <p>Android pil optimizasyonu arka plan bildirimlerini erteleyebilir. Lütfen cihazınızdan <strong>Ayarlar &rarr; Uygulamalar &rarr; Bodhi &rarr; Pil &rarr; Kısıtlanmamış</strong> ayarını seçiniz.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Günlüklerimi yeni telefonuma nasıl aktarırım?</div>
+        <p>Bodhi'de <strong>Benim &rarr; Ayarlar &rarr; Verileri Dışa Aktar</strong> seçeneğini kullanarak yedeğinizi kaydedebilir ve yeni cihazınızda içe aktarabilirsiniz.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Google Play aboneliğimi nasıl iptal ederim?</div>
+        <p>Google Play Store uygulamasından profil resminize dokunup <strong>Ödemeler ve Abonelikler &rarr; Abonelikler</strong> adımından iptal edebilirsiniz.</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Geliştirici İletişim / Contact Support</h3>
+        <p>E-posta: <code>bodhi.mindfulness.app@gmail.com</code></p>
+        <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Support%20Inquiry" class="contact-btn">E-posta Gönder</a>
+      </div>
+      <section lang="en" id="english">
+        <h2>Help and Support in English</h2>
+        <p>For a new phone, open Me → Settings → Data Management &amp; Backup, export a JSON backup and import it on the new device. Keep the backup in a location you control.</p>
+        <p>Manage or cancel a subscription in <a href="https://play.google.com/store/account/subscriptions">Google Play</a>. Restore eligible purchases from Bodhi using the same Google Play account.</p>
+        <p>Android may delay reminders. Check notification permission and the Bodhi reminder channel in Android Settings. For other help, <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Support%20Inquiry">email Bodhi support</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      <a href="privacy.html">Privacy Policy</a> | 
+      <a href="terms.html">Terms of Service</a> | 
+      <a href="deletion.html">Data Deletion</a> | 
+      <a href="support.html">Support</a>
+    </p>
+    <p style="margin-top: 8px;">&copy; 2026 Bodhi. All rights reserved.</p>
+  </footer>
+</body>
+</html>

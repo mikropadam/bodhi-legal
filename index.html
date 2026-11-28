@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bodhi — Official Legal, Privacy & Support Center</title>
+  <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Privacy Policy, Terms of Service, Data Deletion Instructions, and Support.">
+  <style>
+    :root {
+      --bg: #0C0A09;
+      --card-bg: #171513;
+      --card-border: rgba(205, 170, 95, 0.22);
+      --card-border-hover: rgba(205, 170, 95, 0.5);
+      --gold: #CDAA5F;
+      --gold-light: #EBD6A7;
+      --gold-dim: rgba(205, 170, 95, 0.12);
+      --text: #F3F4F6;
+      --text-muted: #9CA3AF;
+      --accent: #D97706;
+      --danger: #EF4444;
+      --success: #10B981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+      padding: 0;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: radial-gradient(circle at 50% 0%, #261E16 0%, #0C0A09 85%);
+      border-bottom: 1px solid var(--card-border);
+      padding: 48px 24px 32px;
+      text-align: center;
+      position: relative;
+    }
+    .top-bar {
+      max-width: 1000px;
+      margin: 0 auto 24px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 12px;
+    }
+    .lang-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 3px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 16px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .lang-btn.active {
+      background: var(--gold);
+      color: #0C0A09;
+    }
+    .brand-container {
+      margin-bottom: 8px;
+    }
+    .brand {
+      font-family: Georgia, serif;
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 4px;
+      display: inline-block;
+      text-shadow: 0 0 35px rgba(205, 170, 95, 0.35);
+    }
+    .tagline {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      font-weight: 300;
+      letter-spacing: 1px;
+      max-width: 600px;
+      margin: 0 auto 28px;
+    }
+    nav.tabs-nav {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: var(--card-bg);
+      color: var(--text-muted);
+      border: 1px solid var(--card-border);
+      padding: 10px 20px;
+      border-radius: 24px;
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .tab-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+    .tab-btn.active {
+      background: var(--gold);
+      color: #0C0A09;
+      border-color: var(--gold);
+      box-shadow: 0 4px 16px rgba(205, 170, 95, 0.25);
+    }
+    main {
+      flex: 1;
+      max-width: 920px;
+      width: 100%;
+      margin: 36px auto;
+      padding: 0 20px 60px;
+    }
+    .panel {
+      display: none;
+    }
+    .panel.active {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 36px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+    }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      color: var(--gold);
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 14px;
+      letter-spacing: 0.5px;
+    }
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 1.35rem;
+      color: var(--gold-light);
+      margin-top: 32px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h3 {
+      font-size: 1.08rem;
+      color: #E5E7EB;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    p {
+      margin-bottom: 14px;
+      color: #D1D5DB;
+    }
+    ul, ol {
+      margin: 12px 0 18px 24px;
+      color: #D1D5DB;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    strong {
+      color: #F9FAFB;
+    }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: var(--gold-light);
+      font-family: monospace;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 14px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+    .badge-google {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.5);
+      color: #34D399;
+    }
+    .badge-warning {
+      background: rgba(239, 68, 68, 0.15);
+      border: 1px solid rgba(239, 68, 68, 0.5);
+      color: #F87171;
+    }
+    .info-box {
+      background: rgba(205, 170, 95, 0.08);
+      border-left: 4px solid var(--gold);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+    }
+    .warning-box {
+      background: rgba(239, 68, 68, 0.08);
+      border-left: 4px solid var(--danger);
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+    }
+    .step-list {
+      list-style: none;
+      counter-reset: steps;
+      margin: 20px 0;
+      padding-left: 0;
+    }
+    .step-list li {
+      counter-increment: steps;
+      position: relative;
+      padding-left: 46px;
+      margin-bottom: 18px;
+    }
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 32px;
+      height: 32px;
+      background: var(--gold);
+      color: #0C0A09;
+      font-weight: 700;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--card-border);
+      padding: 18px 0;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+    .faq-q {
+      font-weight: 600;
+      color: var(--gold-light);
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+    .contact-card {
+      background: linear-gradient(135deg, rgba(205, 170, 95, 0.1) 0%, rgba(23, 21, 19, 0.8) 100%);
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 24px;
+    }
+    .contact-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: var(--gold);
+      color: #0C0A09;
+      font-weight: 700;
+      padding: 10px 26px;
+      border-radius: 24px;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+    .contact-btn:hover {
+      background: var(--gold-light);
+    }
+    footer {
+      background: #080706;
+      border-top: 1px solid var(--card-border);
+      text-align: center;
+      padding: 32px 20px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+    @media (max-width: 680px) {
+      .brand { font-size: 2.2rem; }
+      .card { padding: 24px 18px; }
+      nav.tabs-nav { gap: 6px; }
+      .tab-btn { padding: 8px 14px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="top-bar">
+      <div class="lang-switcher">
+        <button class="lang-btn active" id="btn-tr" onclick="setLanguage('tr')">TR</button>
+        <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">EN</button>
+      </div>
+    </div>
+    <div class="brand-container">
+      <div class="brand">BODHI</div>
+    </div>
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement & Dharma Contemplation">
+      Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü
+    </div>
+    <nav class="tabs-nav">
+      <a href="#privacy" class="tab-btn active" onclick="showTab('privacy', event)">
+        <span data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</span>
+      </a>
+      <a href="#terms" class="tab-btn" onclick="showTab('terms', event)">
+        <span data-tr="Kullanım Koşulları" data-en="Terms of Service">Kullanım Koşulları</span>
+      </a>
+      <a href="#deletion" class="tab-btn" onclick="showTab('deletion', event)">
+        <span data-tr="Veri Silme Talebi" data-en="Data Deletion">Veri Silme Talebi</span>
+      </a>
+      <a href="#support" class="tab-btn" onclick="showTab('support', event)">
+        <span data-tr="Destek & İletişim" data-en="Support & Help">Destek & İletişim</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TAB: PRIVACY POLICY -->
+    <div id="tab-privacy" class="panel active">
+      <div class="card">
+        <h1 data-tr="Gizlilik Politikası" data-en="Privacy Policy">Gizlilik Politikası</h1>
+        <p><strong data-tr="Son Güncelleme / Yürürlük:" data-en="Last Updated / Effective Date:">Son Güncelleme / Yürürlük:</strong> 15 Kasım 2026</p>
+
+        <!-- TR Content -->
+        <div class="content-lang lang-tr">
+          <div class="info-box">
+            <strong>Özet:</strong> Bodhi, <strong>"Önce Gizlilik" (Privacy-First)</strong> ve <strong>"Çevrimdışı Öncelikli" (Offline-First)</strong> mimari ile geliştirilmiştir. Kişisel günlükleriniz, sözleriniz, meditasyon ve uyku verileriniz yalnızca cihazınızın güvenli yerel belleğinde saklanır. Sunucularımıza aktarılmaz, izlenmez ve asla satılmaz.
+          </div>
+
+          <h2>1. Veri Sorumlusu ve Felsefemiz</h2>
+          <p>Bodhi ekibi olarak kullanıcılarımızın zihinsel dinginlik ve mahremiyetine mutlak saygı duyuyoruz. Uygulamamızın temel prensibi, kullanıcının en derin yansımalarını ve tefekkürlerini tamamen kendi cihazında tutmasıdır.</p>
+
+          <h2>2. Toplanan Bilgiler ve Saklama Biçimi</h2>
+          <ul>
+            <li><strong>Yansıma ve Günlük Kayıtları (Journal):</strong> Yazdığınız günlükler, seçtiğiniz duygu durumları ve notlar doğrudan cihazınızdaki yerel veritabanında <strong>AES-256 (HiveAesCipher)</strong> ile şifrelenmiş olarak saklanır. Şifreleme anahtarı Android Donanım Güvenlik Modülü (Android Keystore) üzerinde tutulur; sunucuya ASLA aktarılmaz.</li>
+            <li><strong>Kendime Sözler (Promises):</strong> Belirlediğiniz kişisel niyetler ve takip durumları şifrelenmiş yerel bellekte tutulur.</li>
+            <li><strong>Favoriler ve Tamamlanan Seanslar:</strong> Beğendiğiniz kavramlar, dinlediğiniz seans geçmişi ve seriler cihazınızda muhafaza edilir.</li>
+            <li><strong>Abonelik ve satın alma verileri:</strong> Google Play Billing ödemeyi işler. RevenueCat, Premium yetkisini doğrulamak için takma adlı uygulama kullanıcı kimliğini, satın alma geçmişini ve mağaza satın alma belirteçlerini HTTPS üzerinden işler. Bodhi ödeme kartı bilgilerinizi almaz veya saklamaz.</li>
+            <li><strong>Reklam ve Davranış Takibi Yok:</strong> Uygulamamızda üçüncü taraf davranışsal analitik kütüphanesi (Facebook Pixel, Firebase Analytics, AppsFlyer vb.) <strong>BULUNMAMAKTADIR</strong>. Kullanıcı hareketleriniz takip edilmez.</li>
+          </ul>
+
+          <h2>3. Cihaz İzinleri ve Kullanım Amaçları</h2>
+          <ul>
+            <li><code>POST_NOTIFICATIONS</code>: Yalnızca sizin ayarladığınız sabah farkındalık çanı, günlük yazma hatırlatıcısı veya uyku vakti ritüellerini göndermek için istenir (Android 13+).</li>
+            <li><code>inexactAllowWhileIdle</code>: Ritüel hatırlatıcıları için kullanılan Android zamanlama modudur. Bodhi exact-alarm izni istemez; Doze ve pil optimizasyonu nedeniyle bildirim tam seçilen dakikada garanti edilemez.</li>
+            <li><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Meditasyon zili, doğa sesleri ve yoga yönlendirmelerinin ekran kapalıyken veya arka plandayken kesintisiz çalabilmesi için gereklidir.</li>
+            <li><code>RECEIVE_BOOT_COMPLETED</code>: Cihaz yeniden başlatıldığında kullanıcının kurduğu hatırlatıcıları sisteme tekrar kaydetmek için kullanılır.</li>
+          </ul>
+
+          <h2>4. Sağlık ve Tıbbi Tavsiye Sorumluluk Reddi</h2>
+          <div class="warning-box">
+            <strong>Önemli Sağlık Uyarısı:</strong> Bodhi bir tıbbi cihaz veya klinik tedavi aracı değildir. Sunulan farkındalık zilleri, rehberli nefes ve somatik yoga hareketleri rahatlama ve kişisel gelişim amaçlıdır. Ciddi anksiyete, klinik depresyon veya bedensel rahatsızlıklarda lütfen yetkili bir sağlık profesyoneline başvurunuz.
+          </div>
+
+          <h2>5. Çocukların Gizliliği</h2>
+          <p>Bodhi, 13 yaşın (veya bulunduğunuz ülkedeki yasal yaş sınırının) altındaki çocukları doğrudan hedeflememekte ve çocuklara ait kimliği belirli verileri bilerek toplamamaktadır.</p>
+
+          <h2>6. Haklarınız ve Veri Silme</h2>
+          <p>Tüm kişisel verilerinizi dilediğiniz an <strong>Benim &rarr; Ayarlar &rarr; Verileri Sıfırla</strong> adımıyla cihazınızdan anında ve kalıcı olarak silebilirsiniz.</p>
+        </div>
+
+        <!-- EN Content -->
+        <div class="content-lang lang-en" style="display: none;">
+          <div class="info-box">
+            <strong>Summary:</strong> Bodhi is architected with a strict <strong>Privacy-First</strong> and <strong>Offline-First</strong> philosophy. Your reflections, promises, meditation records, and journal notes are stored strictly on your local device. We do not transmit, track, profile, or sell your personal reflections.
+          </div>
+
+          <h2>1. Data Controller & Privacy Philosophy</h2>
+          <p>At Bodhi, we consider inner tranquility and personal privacy as fundamental rights. Our core architecture ensures that your contemplation notes remain entirely under your personal custody on your local device.</p>
+
+          <h2>2. Data Collected and Storage Mechanism</h2>
+          <ul>
+            <li><strong>Journal & Reflections:</strong> All journal entries, selected moods, and reflections are securely saved in a local on-device Hive database encrypted with <strong>AES-256 (HiveAesCipher)</strong>. Encryption keys are guarded by the Android Keystore (hardware-backed). Reflections NEVER leave your device.</li>
+            <li><strong>Promises & Intentions:</strong> Daily commitments and streak records are kept solely in local encrypted storage.</li>
+            <li><strong>Favorites & Practice History:</strong> Saved glossary terms and completed session states reside in local app preferences.</li>
+            <li><strong>Subscriptions and purchases:</strong> Google Play Billing processes payments. RevenueCat processes a pseudonymous app user ID, purchase history and store purchase tokens over HTTPS to verify Premium access. Bodhi does not receive or store payment card details.</li>
+            <li><strong>Zero Behavioral Tracking:</strong> We do NOT bundle third-party tracking or behavioral advertising SDKs (e.g., Facebook Pixel, Firebase Analytics, Adjust, AppsFlyer).</li>
+          </ul>
+
+          <h2>3. Device Permissions & Purpose</h2>
+          <ul>
+            <li><code>POST_NOTIFICATIONS</code>: Used exclusively to deliver scheduled ritual reminders (morning bell, evening reflection, sleep reminder) configured by you (Android 13+).</li>
+            <li><code>inexactAllowWhileIdle</code>: Android scheduling mode for ritual reminders. Bodhi does not request exact-alarm permission, and Doze or battery optimization can delay delivery beyond the configured minute.</li>
+            <li><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Allows mindful bells, nature soundscapes, and yoga audio to play continuously while the screen is off.</li>
+            <li><code>RECEIVE_BOOT_COMPLETED</code>: Re-schedules your active ritual alarms after your device restarts.</li>
+          </ul>
+
+          <h2>4. Health & Medical Disclaimer</h2>
+          <div class="warning-box">
+            <strong>Health Advisory:</strong> Bodhi is not a medical device or healthcare provider. Meditation bells, breathwork, and somatic yoga exercises are for relaxation and general wellbeing. They do not constitute medical diagnosis, clinical treatment, or psychological therapy.
+          </div>
+
+          <h2>5. Children's Privacy</h2>
+          <p>Bodhi is intended for general audiences and does not knowingly collect personally identifiable information from children under 13 (or under applicable local age thresholds).</p>
+
+          <h2>6. User Rights & Data Deletion</h2>
+          <p>You maintain complete control. You can permanently erase all stored local data at any time via <strong>Me &rarr; Settings &rarr; Reset Data</strong>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB: TERMS OF SERVICE -->
+    <div id="tab-terms" class="panel">
+      <div class="card">
+        <h1 data-tr="Kullanım Koşulları" data-en="Terms of Service">Kullanım Koşulları</h1>
+        <p><strong data-tr="Yürürlük Tarihi:" data-en="Effective Date:">Yürürlük Tarihi:</strong> 15 Kasım 2026</p>
+
+        <!-- TR Content -->
+        <div class="content-lang lang-tr">
+          <h2>1. Kabul ve Kapsam</h2>
+          <p>Bodhi mobil uygulamasını indirerek, kurarak veya kullanarak bu Kullanım Koşullarını kabul etmiş olursunuz. Koşulları kabul etmiyorsanız lütfen uygulamayı kullanmayınız ve cihazınızdan kaldırınız.</p>
+
+          <h2>2. Hizmetin Niteliği ve Tıbbi Sorumluluk Reddi</h2>
+          <p>Bodhi; bireysel farkındalık, meditasyon, nefes pratikleri, felsefi kavramlar (Dharma) ve hafif somatik yoga egzersizleri sunan bir rehberdir. Uygulama bir sağlık kuruluşu veya tıbbi otorite değildir. Sunulan içeriklerin hiçbiri teşhis, tedavi veya tıbbi garanti niteliği taşımaz. Egzersizleri kendi fiziksel sınırlarınız dahilinde uygulayınız.</p>
+
+          <h2>3. Fikri Mülkiyet</h2>
+          <p>Bodhi uygulamasındaki tüm tasarımlar, özgün metinler, ses düzenlemeleri, keşiş illüstrasyonları ve Tibet/Dharma temalı görsel varlıklar telif hakları ile korunmaktadır. Önceden yazılı izin alınmaksızın kopyalanamaz, çoğaltılamaz veya ticari amaçla kullanılamaz.</p>
+
+          <h2>4. Ücretli Abonelikler ve İptal Koşulları</h2>
+          <p>Bodhi, bazı gelişmiş ses manzaraları ve seansları için opsiyonel Premium abonelikler sunabilir. Tüm ödeme işlemleri <strong>Google Play Faturalandırma Sistemi</strong> güvencesiyle yürütülür.</p>
+          <ul>
+            <li>Abonelikler, cari dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.</li>
+            <li>Aboneliğinizi dilediğiniz zaman Google Play Store uygulamasındaki <strong>Ödemeler ve Abonelikler</strong> bölümünden veya <a href="https://play.google.com/store/account/subscriptions" target="_blank" style="color: var(--gold);">Google Play Abonelik Yöneticisi</a> üzerinden iptal edebilirsiniz.</li>
+            <li>İptal durumunda mevcut fatura dönemi sonuna kadar Premium erişiminiz devam eder.</li>
+          </ul>
+
+          <h2>5. Sorumluluğun Sınırlandırılması</h2>
+          <p>Uygulama "olduğu gibi" (as-is) sunulmaktadır. Geliştirici, kesintisiz çalışma veya kullanıcının kişisel hedeflerine ulaşma garantisi vermez.</p>
+        </div>
+
+        <!-- EN Content -->
+        <div class="content-lang lang-en" style="display: none;">
+          <h2>1. Agreement to Terms</h2>
+          <p>By downloading, installing, or using the Bodhi mobile application, you agree to be bound by these Terms of Service. If you do not agree to these terms, please discontinue using the app and uninstall it from your device.</p>
+
+          <h2>2. Scope of Service & Medical Disclaimer</h2>
+          <p>Bodhi provides mindfulness bells, meditation guidance, philosophical glossary exploration, and somatic yoga practices. Bodhi is not a healthcare provider or medical practitioner. Content is for mindfulness and relaxation only, not medical treatment or clinical diagnosis.</p>
+
+          <h2>3. Intellectual Property Rights</h2>
+          <p>All original texts, illustrations, audio designs, monk artwork, and software code are the intellectual property of the Bodhi project and are protected by applicable copyright laws.</p>
+
+          <h2>4. In-App Subscriptions & Cancellation</h2>
+          <p>Optional Premium features are billed securely through the <strong>Google Play Billing System</strong>.</p>
+          <ul>
+            <li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing cycle.</li>
+            <li>You can manage or cancel your subscription at any time via Google Play Store &rarr; Payments & Subscriptions or directly via the <a href="https://play.google.com/store/account/subscriptions" target="_blank" style="color: var(--gold);">Google Play Subscriptions Center</a>.</li>
+            <li>Upon cancellation, you maintain full access until the end of the current pre-paid cycle.</li>
+          </ul>
+
+          <h2>5. Limitation of Liability</h2>
+          <p>The application is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB: DATA DELETION REQUEST (GOOGLE PLAY REQUIREMENT) -->
+    <div id="tab-deletion" class="panel">
+      <div class="card">
+        <span class="badge badge-google" data-tr="Google Play Veri Güvenliği Standardı" data-en="Google Play Data Safety Standard">Google Play Veri Güvenliği Standardı</span>
+        <h1 data-tr="Veri Silme Talebi ve Yönergeleri" data-en="Data Deletion Instructions & Request">Veri Silme Talebi ve Yönergeleri</h1>
+        <p><strong data-tr="Politika Uyumluluğu:" data-en="Policy Compliance:">Politika Uyumluluğu:</strong> Google Play User Data & Account Deletion Policy</p>
+
+        <!-- TR Content -->
+        <div class="content-lang lang-tr">
+          <div class="info-box">
+            Bodhi, <strong>hesapsız ve çevrimdışı öncelikli</strong> bir yapıya sahiptir. Verileriniz uzak sunucularda değil, doğrudan kendi cihazınızda saklandığı için verilerinizin kontrolü ve silinmesi tamamen sizin elinizdedir.
+          </div>
+
+          <h2>1. Uygulama İçinden Anında Veri Sıfırlama (Önerilen)</h2>
+          <p>Uygulama içerisindeki tüm verilerinizi (günlükler, sözler, favoriler, okuma geçmişi ve ayarlar) saniyeler içinde kalıcı olarak silmek için:</p>
+          <ol class="step-list">
+            <li>Bodhi uygulamasını açın.</li>
+            <li>Alt menüden <strong>Benim</strong> sekmesine dokunun.</li>
+            <li><strong>Ayarlar</strong> (çark simgesi) bölümünü açın.</li>
+            <li>Sayfanın altındaki <strong>Verileri Sıfırla</strong> butonuna dokunun ve onaylayın.</li>
+          </ol>
+          <p>Bu işlem yerel veritabanındaki tüm kayıtları geri döndürülemez biçimde yok eder.</p>
+
+          <h2>2. Uygulamayı Cihazdan Kaldırarak Silme</h2>
+          <p>Bodhi sunucularında herhangi bir kullanıcı profili veya verisi tutulmadığından, uygulamayı telefonunuzdan kaldırdığınızda Android işletim sistemi uygulamaya ait tüm verileri cihazınızdan tamamen ve kalıcı olarak temizler.</p>
+
+          <h2>3. Uzaktan Destek ve Manuel Doğrulama Talebi</h2>
+          <p>Verilerinizin silinmesiyle ilgili herhangi bir sorunuz varsa veya geliştirici ekibimizden teyit almak isterseniz destek adresimize talep iletebilirsiniz:</p>
+          <div class="contact-card">
+            <h3>Veri Silme Destek İletişimi</h3>
+            <p>E-posta: <code>bodhi.mindfulness.app@gmail.com</code></p>
+            <p>Konu: <code>[Veri Silme] Bodhi Kullanıcı Talebi</code></p>
+            <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Veri%20Silme%20Talebi" class="contact-btn">E-posta ile Talep Gönder</a>
+          </div>
+        </div>
+
+        <!-- EN Content -->
+        <div class="content-lang lang-en" style="display: none;">
+          <div class="info-box">
+            Bodhi is an <strong>account-free and offline-first</strong> app. Because all personal reflections and settings reside strictly on your physical device and never on remote servers, you have full sovereign control over data deletion.
+          </div>
+
+          <h2>1. In-App Instant Data Purge (Recommended)</h2>
+          <p>To immediately and permanently delete all your data (journal reflections, promises, favorites, streaks, and preferences):</p>
+          <ol class="step-list">
+            <li>Open the Bodhi app.</li>
+            <li>Navigate to the <strong>Me</strong> tab from the bottom navigation.</li>
+            <li>Select <strong>Settings</strong>.</li>
+            <li>Scroll down and tap <strong>Reset Data</strong> and confirm.</li>
+          </ol>
+          <p>This action irrevocably purges all local storage boxes.</p>
+
+          <h2>2. Complete Deletion via Uninstall</h2>
+          <p>Because Bodhi does not maintain remote cloud user accounts, uninstalling Bodhi from your Android device immediately purges all application sandbox data from your hardware.</p>
+
+          <h2>3. Web Deletion Request & Assistance</h2>
+          <p>If you have any questions or require developer confirmation regarding data handling, contact us directly:</p>
+          <div class="contact-card">
+            <h3>Data Deletion Assistance</h3>
+            <p>Email: <code>bodhi.mindfulness.app@gmail.com</code></p>
+            <p>Subject: <code>[Data Deletion] Bodhi Request</code></p>
+            <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Data%20Deletion%20Request" class="contact-btn">Submit Deletion Request</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB: SUPPORT & HELP -->
+    <div id="tab-support" class="panel">
+      <div class="card">
+        <h1 data-tr="Destek & Sıkça Sorulan Sorular" data-en="Support & FAQ">Destek & Sıkça Sorulan Sorular</h1>
+        <p><strong data-tr="Yardım Merkezi:" data-en="Help Center:">Yardım Merkezi:</strong> Bodhi Kullanıcı Rehberi</p>
+
+        <!-- TR Content -->
+        <div class="content-lang lang-tr">
+          <h2>Sıkça Sorulan Sorular (SSS)</h2>
+          
+          <div class="faq-item">
+            <div class="faq-q">Bildirim sesleri veya sabah çanı zamanında çalmıyor, ne yapmalıyım?</div>
+            <p>Android'in agresif pil tasarruf optimizasyonu alarmları geciktirebilir. Çözüm için: <em>Cihaz Ayarları &rarr; Uygulamalar &rarr; Bodhi &rarr; Pil &rarr; Kısıtlanmamış (Unrestricted)</em> seçeneğini işaretleyiniz. Ayrıca <strong>Alarmlar ve Hatırlatıcılar</strong> izninin açık olduğundan emin olunuz.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">Telefonumu değiştirdiğimde günlüklerim aktarılır mı?</div>
+            <p>Bodhi maksimum gizlilik için çevrimdışı çalışır. İleride veri kaybı yaşamamak için <em>Benim &rarr; Ayarlar &rarr; Verileri Dışa Aktar</em> seçeneğiyle yedeğinizi alabilir ve yeni cihazınıza içe aktarabilirsiniz.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">Aboneliğimi nasıl iptal edebilirim?</div>
+            <p>Google Play Store uygulamasını açıp sağ üstteki profil simgenize dokununuz. <strong>Ödemeler ve Abonelikler &rarr; Abonelikler</strong> menüsünden Bodhi'yi seçip dilediğiniz an iptal edebilirsiniz.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Bize Ulaşın</h3>
+            <p>Geri bildirim, hata bildirimi veya önerileriniz için:</p>
+            <p>E-posta: <code>bodhi.mindfulness.app@gmail.com</code></p>
+            <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Destek%20Talebi" class="contact-btn">E-posta ile İletişime Geçin</a>
+          </div>
+        </div>
+
+        <!-- EN Content -->
+        <div class="content-lang lang-en" style="display: none;">
+          <h2>Frequently Asked Questions (FAQ)</h2>
+          
+          <div class="faq-item">
+            <div class="faq-q">Notification bells or morning alerts are delayed, how do I fix this?</div>
+            <p>Android battery optimizations can sometimes defer scheduled background jobs. To ensure punctual chimes: Go to <em>Android Settings &rarr; Apps &rarr; Bodhi &rarr; Battery &rarr; Unrestricted</em>. Additionally, ensure <strong>Alarms & Reminders</strong> permission is granted.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">Are my journal reflections backed up when I switch phones?</div>
+            <p>Bodhi functions offline-first for uncompromising privacy. You can safely create an export archive via <em>Me &rarr; Settings &rarr; Export Data</em> and restore it onto your new device.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">How do I cancel my subscription?</div>
+            <p>Open the Google Play Store on your device, tap your profile avatar &rarr; <strong>Payments & subscriptions &rarr; Subscriptions</strong> &rarr; Select Bodhi and choose Cancel.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Contact Support</h3>
+            <p>For feedback, bug reports, or questions:</p>
+            <p>Email: <code>bodhi.mindfulness.app@gmail.com</code></p>
+            <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Support%20Inquiry" class="contact-btn">Contact via Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#privacy" onclick="showTab('privacy', event)">Gizlilik Politikası (Privacy Policy)</a>
+      <a href="#terms" onclick="showTab('terms', event)">Kullanım Koşulları (Terms)</a>
+      <a href="#deletion" onclick="showTab('deletion', event)">Veri Silme (Data Deletion)</a>
+      <a href="#support" onclick="showTab('support', event)">Destek (Support)</a>
+    </div>
+    <p>&copy; 2026 Bodhi Project. All rights reserved. Crafted with serenity, privacy, and reverence.</p>
+  </footer>
+
+  <script>
+    let currentLang = 'tr';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('btn-' + lang).classList.add('active');
+
+      document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+
+      document.querySelectorAll('.content-lang').forEach(el => {
+        el.style.display = 'none';
+      });
+      document.querySelectorAll('.lang-' + lang).forEach(el => {
+        el.style.display = 'block';
+      });
+    }
+
+    function showTab(tabName, event) {
+      if (event) event.preventDefault();
+      document.querySelectorAll('.tabs-nav .tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+
+      const targetTab = document.querySelector(`.tabs-nav a[href="#${tabName}"]`);
+      if (targetTab) targetTab.classList.add('active');
+
+      const targetPanel = document.getElementById('tab-' + tabName);
+      if (targetPanel) {
+        targetPanel.classList.add('active');
+      }
+
+      window.location.hash = tabName;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Auto-select tab based on hash
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (['privacy', 'terms', 'deletion', 'support'].includes(hash)) {
+        showTab(hash);
+      }
+      // Detect browser language
+      const userLang = navigator.language || navigator.userLanguage;
+      if (userLang && userLang.toLowerCase().startsWith('en')) {
+        setLanguage('en');
+      }
+    });
+
+    window.addEventListener('hashchange', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (['privacy', 'terms', 'deletion', 'support'].includes(hash)) {
+        showTab(hash);
+      }
+    });
+  </script>
+</body>
+</html>
