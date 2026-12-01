@@ -383,7 +383,7 @@
           <h2>3. Cihaz İzinleri ve Kullanım Amaçları</h2>
           <ul>
             <li><code>POST_NOTIFICATIONS</code>: Yalnızca sizin ayarladığınız sabah farkındalık çanı, günlük yazma hatırlatıcısı veya uyku vakti ritüellerini göndermek için istenir (Android 13+).</li>
-            <li><code>inexactAllowWhileIdle</code>: Ritüel hatırlatıcıları için kullanılan Android zamanlama modudur. Bodhi exact-alarm izni istemez; Doze ve pil optimizasyonu nedeniyle bildirim tam seçilen dakikada garanti edilemez.</li>
+            <li>Ritüel hatırlatıcıları varsayılan olarak yaklaşık zamanlanır. Ayarlar’da “Seçtiğim dakikada gönder” seçeneğini açarsanız Bodhi, Android 12 ve üzeri sürümlerde <code>SCHEDULE_EXACT_ALARM</code> özel erişimini ister. Seçenek kapalıysa veya özel erişim yoksa yaklaşık zamanlama kullanılır ve Android bildirimi geciktirebilir.</li>
             <li><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Meditasyon zili, doğa sesleri ve yoga yönlendirmelerinin ekran kapalıyken veya arka plandayken kesintisiz çalabilmesi için gereklidir.</li>
             <li><code>RECEIVE_BOOT_COMPLETED</code>: Cihaz yeniden başlatıldığında kullanıcının kurduğu hatırlatıcıları sisteme tekrar kaydetmek için kullanılır.</li>
           </ul>
@@ -421,7 +421,7 @@
           <h2>3. Device Permissions & Purpose</h2>
           <ul>
             <li><code>POST_NOTIFICATIONS</code>: Used exclusively to deliver scheduled ritual reminders (morning bell, evening reflection, sleep reminder) configured by you (Android 13+).</li>
-            <li><code>inexactAllowWhileIdle</code>: Android scheduling mode for ritual reminders. Bodhi does not request exact-alarm permission, and Doze or battery optimization can delay delivery beyond the configured minute.</li>
+            <li>Ritual reminders use approximate scheduling by default. If you enable “Deliver at my selected minute” in Settings, Bodhi requests <code>SCHEDULE_EXACT_ALARM</code> special access on Android 12 and later. When the option is off or special access is unavailable, Android can delay approximate reminders.</li>
             <li><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Allows mindful bells, nature soundscapes, and yoga audio to play continuously while the screen is off.</li>
             <li><code>RECEIVE_BOOT_COMPLETED</code>: Re-schedules your active ritual alarms after your device restarts.</li>
           </ul>
