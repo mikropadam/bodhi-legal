@@ -84,7 +84,7 @@
       </div>
 
       <h2>1. Uygulama İçinden Kalıcı Silme (In-App Purge)</h2>
-      <p>Tüm yansıma ve uygulama verilerinizi tek tıkla silmek için:</p>
+      <p>Bodhi’nin cihazda tuttuğu verileri Ayarlar’dan silebilirsiniz.</p>
       <ol class="step-list">
         <li>Bodhi uygulamasını açın.</li>
         <li>Alt menüdeki <strong>Benim (Me)</strong> sekmesine dokunun.</li>
@@ -93,17 +93,18 @@
       </ol>
       <p>Bu işlem kapsamlı bir veri imhası gerçekleştirir:</p>
       <ul style="margin: 12px 0 16px 24px; color: #D1D5DB;">
-        <li>Tüm AES-256 şifreli Hive veritabanı kutuları (<code>journal_store_v1</code>, <code>promises_store_v1</code>, <code>journey_progress_store_v1</code>, <code>streak_store_v1</code>, <code>session_runs_v1</code>, <code>bodhi_tour_state_v1</code>, <code>daily_plans_v1</code>, <code>glossary_favorites</code>, <code>hive_migration_backup_v1</code>, <code>migration_meta_v1</code>, <code>encryption_meta_v1</code>) kalıcı olarak silinir.</li>
+        <li>Günlük, sözler, ilerleme, geçmiş, favoriler ve diğer yerel depolardaki kayıtlar temizlenir.</li>
         <li>Tüm SharedPreferences kullanıcı tercihleri ve tema ayarları sıfırlanır.</li>
         <li>Android ana ekran widget'ı önbelleği ve anlık durum verileri temizlenir.</li>
         <li>İçerik öneri geri bildirimleri (recommendation feedback) ve geçici dışa aktarma (export) dosyaları tamamen temizlenir.</li>
         <li>Arka planda çalan sesler durdurulur, tüm planlı hatırlatıcı bildirimleri iptal edilir ve uygulama durumu baştan başlatılır.</li>
-        <li><strong>Satın Alma Kayıtları Korunur:</strong> Google Play Store ve RevenueCat üzerindeki lisans kayıtlarınız silinmez; yalnızca yerel önbellek temizlenir. "Satın Alımları Geri Yükle" seçeneğiyle Premium haklarınızı her zaman yeniden etkinleştirebilirsiniz.</li>
+        <li>Satın alma doğrulamasının cihazdaki önbelleği temizlenir. Google Play ve RevenueCat kayıtları sıfırlamadan etkilenmez. Aktif Premium haklarını “Satın Alımları Geri Yükle” ile geri yükleyebilirsiniz.</li>
       </ul>
       <p>Silme işlemi sırasında herhangi bir depolama biriminde hata oluşması durumunda kullanıcıya yanıltıcı başarı mesajı gösterilmez; temizlenen ve temizlenemeyen depolar şeffafça raporlanır.</p>
+      <p>Başka bir uygulamayla paylaştığınız veya Bodhi dışında kaydettiğiniz kopyaları ilgili uygulamadan veya klasörden silebilirsiniz.</p>
 
       <h2>2. Uygulamayı Kaldırarak Silme (Uninstall)</h2>
-      <p>Bodhi harici bir sunucuda profil tutmadığı için, uygulamayı Android cihazınızdan kaldırmanız durumunda tüm yerel veriler işletim sistemi tarafından silinir.</p>
+      <p>Bodhi’yi kaldırdığınızda Android uygulamanın kendi depolama alanını siler. Bodhi dışında sakladığınız kopyaları ilgili uygulamadan veya klasörden silebilirsiniz.</p>
 
       <h2>3. Manuel Destek Talebi (Web Request)</h2>
       <p>RevenueCat’teki satın alma doğrulama verileriniz için silme başvurusu yapmak üzere destek ekibine yazın. Google Play hesabınızdaki kayıtlar Google tarafından yönetilir. Günlük, yedek dosyası veya kart bilgisi göndermeyin.</p>
