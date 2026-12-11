@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bodhi — Gizlilik Politikası / Privacy Policy</title>
+  <title data-tr="Bodhi · Gizlilik Politikası" data-en="Bodhi · Privacy Policy" data-es="Bodhi · Política de privacidad">Bodhi — Gizlilik Politikası / Privacy Policy</title>
   <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Official Privacy Policy.">
   <style>
     :root {
@@ -104,21 +104,34 @@
     footer { background: #080706; border-top: 1px solid var(--card-border); text-align: center; padding: 28px 20px; color: var(--text-muted); font-size: 0.88rem; }
     footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
   </style>
+  <style>
+    [hidden] { display: none !important; }
+    .lang-switcher { display: flex; gap: 8px; justify-content: center; margin: 14px 0; flex-wrap: wrap; }
+    .lang-switcher button { background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 6px; font: inherit; padding: 6px 10px; cursor: pointer; }
+    .lang-switcher button[aria-pressed="true"] { color: var(--gold); font-weight: bold; }
+  </style>
+  <script src="legal-language.js" defer></script>
 </head>
 <body>
   <header>
     <a href="index.html" class="brand">BODHI</a>
-    <div class="tagline">Mindfulness, Somatic Movement & Dharma Contemplation</div>
-    <nav class="subnav">
-      <a href="privacy.html" class="active">Gizlilik (Privacy)</a>
-      <a href="terms.html">Koşullar (Terms)</a>
-      <a href="deletion.html">Veri Silme (Deletion)</a>
-      <a href="support.html">Destek (Support)</a>
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
+    <div class="lang-switcher" role="group" data-language-picker aria-label="Dil">
+      <button type="button" lang="tr" data-language="tr" aria-pressed="true">Türkçe</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+      <button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
+    </div>
+    <nav class="subnav" data-legal-navigation aria-label="Bodhi">
+      <a href="privacy.html" class="active" aria-current="page" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a>
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a>
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a>
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
     </nav>
   </header>
 
   <main>
     <div class="card">
+      <div data-view="tr" lang="tr">
       <h1>Gizlilik Politikası / Privacy Policy</h1>
       <p><strong>Yürürlük Tarihi / Effective Date:</strong> 21 Kasım 2026</p>
       <p><strong>Son Güncelleme / Last Updated:</strong> 8 Aralık 2026</p>
@@ -166,8 +179,12 @@
       <h2>7. Genel Destek / General Support</h2>
       <p><a href="mailto:bodhi.mindfulness.app@gmail.com">bodhi.mindfulness.app@gmail.com</a></p>
 
-      <section lang="en" id="english">
-        <h2>Privacy Policy in English</h2>
+      </div>
+
+      <section lang="en" id="english" data-view="en" hidden>
+        <h1>Privacy Policy</h1>
+        <p><strong>Effective date:</strong> 21 November 2026</p>
+        <p><strong>Last updated:</strong> 8 December 2026</p>
         <p>Emre Gürsoy is the data controller for Bodhi. For requests about personal data, contact <a href="mailto:mikropadamtr@gmail.com">mikropadamtr@gmail.com</a>. Bodhi works without a Bodhi account. Journals, promises, progress and practice history stay in encrypted storage on your device. Appearance and reminder preferences are stored locally. You can transfer your records by exporting and importing a JSON backup in Settings. A shared backup can contain personal records.</p>
         <p>Google Play Billing processes payments. Bodhi displays a privacy notice in the app before its first Premium access check. The RevenueCat SDK uses a pseudonymous app user ID to check Premium access. RevenueCat processes purchase history, product and subscription information, and store purchase tokens when verifying or restoring purchases. Bodhi processes these data to activate, verify and restore monthly and annual subscriptions and one-time Lifetime purchases to the extent necessary to perform the purchase contract. Purchase verification data is transmitted over HTTPS to RevenueCat, Inc., outside Türkiye. Article 9 of Türkiye’s Personal Data Protection Law (KVKK) governs cross-border transfers of personal data. The <a href="https://www.revenuecat.com/dpa">Data Processing Addendum</a> incorporated into RevenueCat’s <a href="https://www.revenuecat.com/terms">Customer Terms</a> describes how RevenueCat processes this data. Bodhi does not receive or store your payment card details. Bodhi has no advertising or behavioral analytics SDK.</p>
         <p>If you email us with a support or personal data request, we use your email address and the information you provide to review and respond to your request. If you choose to share diagnostics, you can review the email draft before sending it. We process KVKK requests to comply with our obligations under Article 13 of the law.</p>
@@ -175,17 +192,63 @@
         <p>Reset Data in Settings clears records, settings, widget data and temporary exports inside Bodhi. The app reports any cleanup failure. Delete copies saved to another app or folder from that location. Resetting Bodhi leaves Google Play and RevenueCat records in place. To request deletion of purchase-verification data, follow the <a href="deletion.html">data deletion instructions</a>. For help, visit <a href="support.html">Support</a> or email <a href="mailto:bodhi.mindfulness.app@gmail.com">bodhi.mindfulness.app@gmail.com</a>.</p>
         <p>Under Article 11 of Türkiye’s Personal Data Protection Law No. 6698 (KVKK), you can ask whether your data is processed and why, how it is used, and which recipients receive it in Türkiye or abroad. Where applicable, you can request correction or deletion, notification to recipients, object to an adverse result based solely on automated processing, and seek compensation for unlawful processing. Contact <a href="mailto:mikropadamtr@gmail.com">mikropadamtr@gmail.com</a> for the application procedure under Article 13 and the applicable rules.</p>
       </section>
+
+      <section lang="es" id="espanol" data-view="es" hidden>
+      <h1>Política de privacidad</h1>
+      <p><strong>Fecha de entrada en vigor:</strong> 21 de noviembre de 2026</p>
+      <p><strong>Última actualización:</strong> 8 de diciembre de 2026</p>
+      <div class="info-box">
+        <strong>Resumen.</strong> Bodhi guarda en tu dispositivo las entradas de tu diario, tus compromisos y tu historial de práctica. Google Play y RevenueCat intervienen en la verificación del acceso a Premium.
+      </div>
+
+      <h2>1. Responsable del tratamiento</h2>
+      <p>Emre Gürsoy es el responsable del tratamiento de los datos de Bodhi. Para consultas sobre tus datos personales, escribe a <a href="mailto:mikropadamtr@gmail.com">mikropadamtr@gmail.com</a>. Bodhi funciona sin una cuenta propia. Sus servidores no guardan perfiles, nombres, direcciones de correo ni contraseñas de usuarios de la aplicación.</p>
+
+      <h2>2. Datos y almacenamiento</h2>
+      <ul>
+        <li><strong>Almacenamiento local.</strong> Tu diario, tus compromisos, tus recorridos y tu historial de práctica se guardan en almacenes Hive cifrados. La clave se protege en el almacenamiento seguro de Android. Tus preferencias de apariencia y recordatorios también se guardan en el dispositivo. Puedes crear e importar una copia JSON desde Ajustes para trasladar tus registros.</li>
+        <li><strong>Archivos compartidos.</strong> Bodhi no envía tu diario ni tus compromisos automáticamente a un servidor. Una copia de seguridad puede contener registros personales. Si compartes una copia o un archivo de exportación, la aplicación o el servicio que elijas puede conservar una copia.</li>
+        <li><strong>Publicidad y analítica.</strong> Bodhi no usa redes publicitarias ni SDK de analítica del comportamiento.</li>
+        <li><strong>Compras y suscripciones.</strong> Google Play Billing procesa el pago. Bodhi muestra un aviso de privacidad antes de comprobar por primera vez el acceso a Premium. El SDK de RevenueCat usa un identificador seudónimo de usuario de la aplicación. Para verificar o restaurar compras, RevenueCat trata el historial de compras, los datos de productos y suscripciones y los tokens de compra de la tienda.
+          <ul>
+            <li>Bodhi trata estos datos para activar, verificar y restaurar suscripciones mensuales y anuales y compras únicas de acceso de por vida, en la medida necesaria y directamente relacionada con la ejecución del contrato. Los datos de verificación se transmiten por HTTPS a RevenueCat, Inc., fuera de Turquía. El artículo 9 de la Ley turca de Protección de Datos Personales (KVKK) regula las transferencias internacionales. El <a href="https://www.revenuecat.com/dpa">Anexo de tratamiento de datos</a> incorporado en las <a href="https://www.revenuecat.com/terms">Condiciones para clientes de RevenueCat</a> explica cómo se tratan esos datos. Bodhi no recibe ni guarda los datos de tu tarjeta de pago.</li>
+          </ul>
+        </li>
+      </ul>
+      <p>Si nos escribes para pedir ayuda o ejercer tus derechos, usamos tu dirección de correo y la información de tu mensaje para revisar y responder a tu solicitud. Si decides compartir un informe de diagnóstico, puedes revisar el borrador antes de enviarlo. Tramitamos las solicitudes relativas a la KVKK para cumplir nuestras obligaciones conforme a su artículo 13.</p>
+
+      <h2>3. Permisos de Android</h2>
+      <ul>
+        <li><code>POST_NOTIFICATIONS</code> permite enviar los recordatorios de campana, reflexión y sueño en Android 13 y versiones posteriores.</li>
+        <li>Por defecto, los recordatorios se programan a una hora aproximada. Si activas el envío en el minuto elegido en Ajustes, Bodhi solicita el acceso especial <code>SCHEDULE_EXACT_ALARM</code> en Android 12 y versiones posteriores. Si la opción está desactivada o el acceso no está disponible, se usa la programación aproximada y Android puede retrasar el aviso.</li>
+        <li><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> permite que el audio de meditación, campanas y sueño siga reproduciéndose con la pantalla apagada.</li>
+        <li><code>RECEIVE_BOOT_COMPLETED</code> vuelve a programar tus recordatorios activos cuando reinicias el dispositivo.</li>
+      </ul>
+
+      <h2>4. Información sobre el uso de Bodhi</h2>
+      <div class="warning-box">Bodhi no es un proveedor de servicios de salud ni un dispositivo médico. Las prácticas se ofrecen con fines de atención plena, relajación y bienestar general. No sustituyen el diagnóstico, el tratamiento clínico ni el consejo médico.</div>
+
+      <h2>5. Eliminación de datos</h2>
+      <p>Abre <strong>Mi espacio → Ajustes</strong> y usa la opción de restablecer los datos para eliminar los registros, las preferencias, los datos del widget y los archivos de exportación temporales de Bodhi. La aplicación te indica qué datos no ha podido borrar. Para las copias que guardaste en otra aplicación o carpeta, bórralas desde allí. El restablecimiento no afecta a los registros de Google Play ni de RevenueCat. Para solicitar la eliminación de datos de verificación de compras, consulta las <a href="deletion.html">instrucciones de eliminación de datos</a>.</p>
+
+      <h2>6. Derechos según la KVKK</h2>
+      <p>El <a href="https://www.kvkk.gov.tr/Icerik/2036/Ilgili-Kisinin-Haklari">artículo 11 de la Ley turca n.º 6698</a> te permite saber si se tratan tus datos y solicitar información sobre su finalidad, uso y destinatarios en Turquía o en el extranjero. Cuando corresponda, puedes solicitar la rectificación de datos incompletos o incorrectos, su eliminación o destrucción y que se informe a los destinatarios. También puedes oponerte a un resultado desfavorable basado exclusivamente en un análisis automatizado y pedir una indemnización por daños derivados de un tratamiento contrario a la ley.</p>
+      <p>Para hacer una solicitud conforme al artículo 13 y a las normas aplicables, escribe a Emre Gürsoy en <a href="mailto:mikropadamtr@gmail.com">mikropadamtr@gmail.com</a>. Consulta también los <a href="https://www.kvkk.gov.tr/Icerik/6938/Kurumumuza-Yapilan-Sikayetlerin-Usul-Sartlarina-Iliskin-Kamuoyu-Duyurusu">procedimientos de solicitud de la autoridad turca</a>.</p>
+
+      <h2>7. Ayuda general</h2>
+      <p>Visita <a href="support.html">Ayuda y soporte</a> o escribe a <a href="mailto:bodhi.mindfulness.app@gmail.com">bodhi.mindfulness.app@gmail.com</a>.</p>
+      </section>
     </div>
   </main>
 
   <footer>
     <p>
-      <a href="privacy.html">Privacy Policy</a> | 
-      <a href="terms.html">Terms of Service</a> | 
-      <a href="deletion.html">Data Deletion</a> | 
-      <a href="support.html">Support</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a> |
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a> |
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a> |
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
     </p>
-    <p style="margin-top: 8px;">&copy; 2026 Bodhi. All rights reserved.</p>
+    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>

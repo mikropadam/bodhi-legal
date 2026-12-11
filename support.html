@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bodhi — Destek & Yardım Merkezi / Support</title>
+  <title data-tr="Bodhi · Destek" data-en="Bodhi · Support" data-es="Bodhi · Ayuda y soporte">Bodhi — Destek &amp; Yardım Merkezi / Support</title>
   <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Support, FAQ & Contact.">
   <style>
     :root {
@@ -57,21 +57,34 @@
     footer { background: #080706; border-top: 1px solid var(--card-border); text-align: center; padding: 28px 20px; color: var(--text-muted); font-size: 0.88rem; }
     footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
   </style>
+  <style>
+    [hidden] { display: none !important; }
+    .lang-switcher { display: flex; gap: 8px; justify-content: center; margin: 14px 0; flex-wrap: wrap; }
+    .lang-switcher button { background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 6px; font: inherit; padding: 6px 10px; cursor: pointer; }
+    .lang-switcher button[aria-pressed="true"] { color: var(--gold); font-weight: bold; }
+  </style>
+  <script src="legal-language.js" defer></script>
 </head>
 <body>
   <header>
     <a href="index.html" class="brand">BODHI</a>
-    <div class="tagline">Mindfulness, Somatic Movement & Dharma Contemplation</div>
-    <nav class="subnav">
-      <a href="privacy.html">Gizlilik (Privacy)</a>
-      <a href="terms.html">Koşullar (Terms)</a>
-      <a href="deletion.html">Veri Silme (Deletion)</a>
-      <a href="support.html" class="active">Destek (Support)</a>
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
+    <div class="lang-switcher" role="group" data-language-picker aria-label="Dil">
+      <button type="button" lang="tr" data-language="tr" aria-pressed="true">Türkçe</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+      <button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
+    </div>
+    <nav class="subnav" data-legal-navigation aria-label="Bodhi">
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a>
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a>
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a>
+      <a href="support.html" class="active" aria-current="page" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
     </nav>
   </header>
 
   <main>
     <div class="card">
+      <div data-view="tr" lang="tr">
       <h1>Destek & Yardım Merkezi / Support Center</h1>
       <p>Bodhi uygulaması ile ilgili her türlü soru, öneri ve geri bildirim için buradayız.</p>
 
@@ -96,23 +109,49 @@
         <p>E-posta: <code>bodhi.mindfulness.app@gmail.com</code></p>
         <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Support%20Inquiry" class="contact-btn">E-posta Gönder</a>
       </div>
-      <section lang="en" id="english">
-        <h2>Help and Support in English</h2>
+      </div>
+
+      <section lang="en" id="english" data-view="en" hidden>
+        <h1>Support</h1>
         <p>For a new phone, open Me → Settings → Data Management &amp; Backup, export a JSON backup and import it on the new device. Keep the backup in a location you control.</p>
         <p>Manage or cancel a subscription in <a href="https://play.google.com/store/account/subscriptions">Google Play</a>. Restore eligible purchases from Bodhi using the same Google Play account.</p>
         <p>Android may delay reminders. Check notification permission and the Bodhi reminder channel in Android Settings. For other help, <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Support%20Inquiry">email Bodhi support</a>.</p>
+      </section>
+
+      <section lang="es" id="espanol" data-view="es" hidden>
+      <h1>Ayuda y soporte</h1>
+      <p>Estamos aquí para responder a tus preguntas y recibir sugerencias y avisos de errores sobre Bodhi.</p>
+
+      <h2>Preguntas frecuentes</h2>
+      <div class="faq-item">
+        <h3 class="faq-q">¿Por qué se retrasan los recordatorios?</h3>
+        <p>Android puede aplazar las notificaciones. Comprueba el permiso de notificaciones y el canal de recordatorios de Bodhi. También puedes revisar <strong>Ajustes de Android → Aplicaciones → Bodhi → Batería</strong> y buscar la opción sin restricciones.</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q">¿Cómo traslado mi diario a otro teléfono?</h3>
+        <p>En Bodhi, abre <strong>Mi espacio → Ajustes → Gestión de datos y copias de seguridad</strong>. Exporta una copia JSON, guárdala en un lugar que controles e impórtala en el teléfono nuevo.</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q">¿Cómo gestiono mi suscripción o recupero una compra?</h3>
+        <p>Abre <a href="https://play.google.com/store/account/subscriptions">Suscripciones de Google Play</a> para gestionar o cancelar tu suscripción. Para recuperar una compra que cumpla los requisitos, selecciona «Restaurar compras» en Bodhi y usa la misma cuenta de Google Play.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Contactar con soporte</h3>
+        <p>Correo electrónico: <code>bodhi.mindfulness.app@gmail.com</code></p>
+        <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Consulta%20de%20soporte%20de%20Bodhi" class="contact-btn">Escribir al equipo de soporte</a>
+      </div>
       </section>
     </div>
   </main>
 
   <footer>
     <p>
-      <a href="privacy.html">Privacy Policy</a> | 
-      <a href="terms.html">Terms of Service</a> | 
-      <a href="deletion.html">Data Deletion</a> | 
-      <a href="support.html">Support</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a> |
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a> |
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a> |
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
     </p>
-    <p style="margin-top: 8px;">&copy; 2026 Bodhi. All rights reserved.</p>
+    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>
