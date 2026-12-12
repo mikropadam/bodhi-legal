@@ -3,23 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-tr="Bodhi · Gizlilik ve Destek" data-en="Bodhi · Privacy and Support" data-es="Bodhi · Privacidad y ayuda">Bodhi · Gizlilik ve Destek</title>
+  <title data-tr="Bodhi · Gizlilik ve Destek" data-en="Bodhi · Privacy and Support" data-es="Bodhi · Privacidad y ayuda" data-pt="Bodhi · Privacidade e suporte">Bodhi · Gizlilik ve Destek</title>
+  <style>
+    body { margin: 0 auto; padding: 2rem 1rem; max-width: 46rem; background: #0c0a09; color: #f3f4f6; font: 1rem/1.6 system-ui, sans-serif; }
+    h1 { font: bold 2rem Georgia, serif; color: #ebd6a7; }
+    [data-language-picker] { display: flex; flex-wrap: wrap; gap: .5rem; }
+    button, a { padding: .6rem .8rem; color: #ebd6a7; }
+    button { font: inherit; border: 1px solid #cdaa5f; border-radius: 1.5rem; background: transparent; cursor: pointer; }
+    button[aria-pressed="true"] { background: #cdaa5f; color: #0c0a09; }
+    ul { list-style: none; padding: 0; }
+    a { display: block; }
+  </style>
   <script src="../legal-language.js" defer></script>
 </head>
 <body>
   <main>
-    <h1 data-tr="Bodhi · Gizlilik ve Destek" data-en="Bodhi · Privacy and Support" data-es="Bodhi · Privacidad y ayuda">Bodhi · Gizlilik ve Destek</h1>
+    <h1 data-tr="Bodhi · Gizlilik ve Destek" data-en="Bodhi · Privacy and Support" data-es="Bodhi · Privacidad y ayuda" data-pt="Bodhi · Privacidade e suporte">Bodhi · Gizlilik ve Destek</h1>
     <div role="group" data-language-picker aria-label="Dil">
       <button type="button" lang="tr" data-language="tr" aria-pressed="true">Türkçe</button>
       <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
       <button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
+      <button type="button" lang="pt-BR" data-language="pt" aria-pressed="false">Português (Brasil)</button>
     </div>
     <nav data-legal-navigation aria-label="Bodhi">
       <ul>
-        <li id="privacy"><a href="../privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a></li>
-        <li id="terms"><a href="../terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a></li>
-        <li><a href="../deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a></li>
-        <li><a href="../support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a></li>
+        <li id="privacy"><a href="../privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a></li>
+        <li id="terms"><a href="../terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a></li>
+        <li id="deletion"><a href="../deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a></li>
+        <li id="support"><a href="../support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a></li>
+        <li><a href="../index.html" data-tr="Ana sayfa" data-en="Home" data-es="Inicio" data-pt="Página inicial">Ana sayfa</a></li>
       </ul>
     </nav>
   </main>
