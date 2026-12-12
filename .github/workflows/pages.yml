@@ -9,6 +9,7 @@ on:
       - '*.html'
       - 'legal-language.js'
       - 'legal/index.html'
+      - 'media-playback.mp4'
 
 permissions: {}
 
@@ -30,7 +31,7 @@ jobs:
         run: |
           mkdir -p _site/legal
           cp {index,privacy,terms,deletion,support}.html _site/
-          cp legal-language.js _site/
+          cp legal-language.js media-playback.mp4 _site/
           cp legal/index.html _site/legal/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
