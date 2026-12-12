@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-tr="Bodhi · Veri Silme" data-en="Bodhi · Data Deletion" data-es="Bodhi · Eliminación de datos">Bodhi — Veri Silme Talebi / Data Deletion Request</title>
+  <title data-tr="Bodhi · Veri Silme" data-en="Bodhi · Data Deletion" data-es="Bodhi · Eliminación de datos" data-pt="Bodhi · Exclusão de dados">Bodhi — Veri Silme Talebi / Data Deletion Request</title>
   <meta name="description" content="Bodhi: User Data & Account Deletion Instructions according to Google Play Developer Policy.">
   <style>
     :root {
@@ -61,6 +61,8 @@
     footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
   </style>
   <style>
+    body { overflow-wrap: anywhere; }
+    @media (max-width: 480px) { .card, .contact-card { padding: 18px; } }
     [hidden] { display: none !important; }
     .lang-switcher { display: flex; gap: 8px; justify-content: center; margin: 14px 0; flex-wrap: wrap; }
     .lang-switcher button { background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 6px; font: inherit; padding: 6px 10px; cursor: pointer; }
@@ -71,17 +73,18 @@
 <body>
   <header>
     <a href="index.html" class="brand">BODHI</a>
-    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma" data-pt="Atenção plena, movimento somático e contemplação do Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
     <div class="lang-switcher" role="group" data-language-picker aria-label="Dil">
       <button type="button" lang="tr" data-language="tr" aria-pressed="true">Türkçe</button>
       <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
       <button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
+      <button type="button" lang="pt-BR" data-language="pt" aria-pressed="false">Português (Brasil)</button>
     </div>
     <nav class="subnav" data-legal-navigation aria-label="Bodhi">
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a>
-      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a>
-      <a href="deletion.html" class="active" aria-current="page" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a>
-      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a>
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a>
+      <a href="deletion.html" class="active" aria-current="page" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a>
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
     </nav>
   </header>
 
@@ -102,7 +105,7 @@
         <li>Bodhi uygulamasını açın.</li>
         <li>Alt menüdeki <strong>Benim (Me)</strong> sekmesine dokunun.</li>
         <li><strong>Ayarlar (Settings)</strong> bölümünü açın.</li>
-        <li>En alttaki <strong>Verileri Sıfırla (Reset Data)</strong> butonuna dokunarak onaylayın.</li>
+        <li><strong>Tüm Verileri Kalıcı Olarak Sil</strong> seçeneğine dokunun ve onaylayın.</li>
       </ol>
       <p>Bu işlem kapsamlı bir veri imhası gerçekleştirir:</p>
       <ul style="margin: 12px 0 16px 24px; color: #D1D5DB;">
@@ -131,7 +134,7 @@
 
       <section lang="en" id="english" data-view="en" hidden>
         <h1>Data Deletion</h1>
-        <p>In Bodhi, open Me → Settings → Data Management &amp; Backup and select Reset Data. The app reports any local storage it could not clear. Copies previously shared with another app or saved outside Bodhi can be deleted from that app or folder.</p>
+        <p>In Bodhi, open Me → Settings → Data Management &amp; Backup and select Delete All Data. The app reports any local storage it could not clear. Copies previously shared with another app or saved outside Bodhi can be deleted from that app or folder.</p>
         <p>To request deletion of purchase-verification data held through RevenueCat, <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Data%20Deletion%20Request">email Bodhi support</a>. We will tell you what information is needed to verify the relevant record. Keep journal content, backup files and payment card details out of your request. Google manages purchase records on your Google Play account. Deleting a RevenueCat record does not cancel your subscription. You can manage it in <a href="https://play.google.com/store/account/subscriptions">Google Play Subscriptions</a>.</p>
       </section>
 
@@ -144,7 +147,7 @@
       <ol class="step-list">
         <li>Abre Bodhi y entra en <strong>Mi espacio</strong>.</li>
         <li>Ve a <strong>Ajustes → Gestión de datos y copias de seguridad</strong>.</li>
-        <li>Selecciona la opción para restablecer los datos y confirma.</li>
+        <li>Selecciona «Eliminar todos los datos» y confirma.</li>
       </ol>
       <ul>
         <li>Se borran el diario, los compromisos, el progreso, el historial, los favoritos y otros registros locales.</li>
@@ -166,17 +169,47 @@
         <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20de%20Bodhi" class="contact-btn">Enviar la solicitud por correo</a>
       </div>
       </section>
+
+      <section lang="pt-BR" id="portugues" data-view="pt" hidden>
+        <span class="badge-google">Padrão de segurança dos dados do Google Play</span>
+        <h1>Como excluir seus dados</h1>
+        <div class="info-box">O Bodhi funciona sem conta própria e prioriza o uso offline. Seu diário, seus compromissos, favoritos e configurações ficam no espaço reservado ao app no dispositivo.</div>
+        <h2>1. Apagar dados no app</h2>
+        <ol class="step-list">
+          <li>Abra o Bodhi e toque em <strong>Meu espaço</strong>.</li>
+          <li>Abra <strong>Configurações</strong>.</li>
+          <li>Toque em <strong>Apagar todos os dados</strong> e confirme a exclusão.</li>
+        </ol>
+        <ul>
+          <li>O Bodhi apaga o diário, os compromissos, o progresso, o histórico, os favoritos e os demais registros locais.</li>
+          <li>As preferências e o tema voltam ao estado inicial. O cache e os dados do widget são apagados.</li>
+          <li>O app exclui as avaliações de recomendações e os arquivos temporários de exportação.</li>
+          <li>O áudio em segundo plano para, os lembretes agendados são cancelados e o app volta ao estado inicial.</li>
+          <li>O cache local de verificação de compras é apagado. Os registros do Google Play e da RevenueCat permanecem. Para recuperar o acesso Premium ativo, use “Restaurar compras”.</li>
+        </ul>
+        <p>Se ocorrer uma falha, o Bodhi informa quais dados não conseguiu apagar. Exclua as cópias compartilhadas ou salvas fora do Bodhi no app ou na pasta correspondente.</p>
+        <h2>2. Desinstalar o Bodhi</h2>
+        <p>Quando você desinstala o Bodhi, o Android apaga o armazenamento próprio do app. É preciso apagar separadamente as cópias salvas fora dele.</p>
+        <h2>3. Solicitar a exclusão dos dados de verificação de compras</h2>
+        <p>Escreva para o suporte para solicitar a exclusão dos dados de verificação de compras mantidos pela RevenueCat. Informaremos quais dados são necessários para identificar o registro. Não envie anotações do diário, arquivos de backup ou dados do cartão.</p>
+        <p>O Google gerencia o histórico de compras da sua conta do Google Play. Excluir um registro da RevenueCat não cancela sua assinatura. Para gerenciá-la, acesse <a href="https://play.google.com/store/account/subscriptions">Assinaturas do Google Play</a>.</p>
+        <div class="contact-card">
+          <h3>Solicitar a exclusão de dados</h3>
+          <p>Escreva para <code>bodhi.mindfulness.app@gmail.com</code> com o assunto “Exclusão de dados do Bodhi”.</p>
+          <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Exclus%C3%A3o%20de%20dados%20do%20Bodhi" class="contact-btn">Enviar pedido por e-mail</a>
+        </div>
+      </section>
     </div>
   </main>
 
   <footer>
     <p>
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a> |
-      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a> |
-      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a> |
-      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a> |
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a> |
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a> |
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
     </p>
-    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
+    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados." data-pt="© 2026 Bodhi. Todos os direitos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>

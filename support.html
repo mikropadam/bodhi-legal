@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-tr="Bodhi · Destek" data-en="Bodhi · Support" data-es="Bodhi · Ayuda y soporte">Bodhi — Destek &amp; Yardım Merkezi / Support</title>
+  <title data-tr="Bodhi · Destek" data-en="Bodhi · Support" data-es="Bodhi · Ayuda y soporte" data-pt="Bodhi · Ajuda e suporte">Bodhi — Destek &amp; Yardım Merkezi / Support</title>
   <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Support, FAQ & Contact.">
   <style>
     :root {
@@ -58,6 +58,8 @@
     footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
   </style>
   <style>
+    body { overflow-wrap: anywhere; }
+    @media (max-width: 480px) { .card, .contact-card { padding: 18px; } }
     [hidden] { display: none !important; }
     .lang-switcher { display: flex; gap: 8px; justify-content: center; margin: 14px 0; flex-wrap: wrap; }
     .lang-switcher button { background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 6px; font: inherit; padding: 6px 10px; cursor: pointer; }
@@ -68,17 +70,18 @@
 <body>
   <header>
     <a href="index.html" class="brand">BODHI</a>
-    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma" data-pt="Atenção plena, movimento somático e contemplação do Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
     <div class="lang-switcher" role="group" data-language-picker aria-label="Dil">
       <button type="button" lang="tr" data-language="tr" aria-pressed="true">Türkçe</button>
       <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
       <button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
+      <button type="button" lang="pt-BR" data-language="pt" aria-pressed="false">Português (Brasil)</button>
     </div>
     <nav class="subnav" data-legal-navigation aria-label="Bodhi">
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a>
-      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a>
-      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a>
-      <a href="support.html" class="active" aria-current="page" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a>
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a>
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a>
+      <a href="support.html" class="active" aria-current="page" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
     </nav>
   </header>
 
@@ -96,7 +99,7 @@
 
       <div class="faq-item">
         <div class="faq-q">Günlüklerimi yeni telefonuma nasıl aktarırım?</div>
-        <p>Bodhi'de <strong>Benim &rarr; Ayarlar &rarr; Verileri Dışa Aktar</strong> seçeneğini kullanarak yedeğinizi kaydedebilir ve yeni cihazınızda içe aktarabilirsiniz.</p>
+        <p>Eski cihazda <strong>Benim → Ayarlar → Tam Yedek Dışa Aktar (JSON)</strong> ile yedeğinizi alın. Dosyayı güvenli bir yerde saklayın. Yeni cihazda aynı menüden “Yedek İçe Aktar (JSON)” seçeneğini kullanın.</p>
       </div>
 
       <div class="faq-item">
@@ -113,7 +116,7 @@
 
       <section lang="en" id="english" data-view="en" hidden>
         <h1>Support</h1>
-        <p>For a new phone, open Me → Settings → Data Management &amp; Backup, export a JSON backup and import it on the new device. Keep the backup in a location you control.</p>
+        <p>On your old phone, go to <strong>Me → Settings → Export Complete Backup (JSON)</strong>. Save the file somewhere you control. On the new phone, open the same menu and choose “Import Backup (JSON)”.</p>
         <p>Manage or cancel a subscription in <a href="https://play.google.com/store/account/subscriptions">Google Play</a>. Restore eligible purchases from Bodhi using the same Google Play account.</p>
         <p>Android may delay reminders. Check notification permission and the Bodhi reminder channel in Android Settings. For other help, <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Bodhi%20Support%20Inquiry">email Bodhi support</a>.</p>
       </section>
@@ -129,7 +132,7 @@
       </div>
       <div class="faq-item">
         <h3 class="faq-q">¿Cómo traslado mi diario a otro teléfono?</h3>
-        <p>En Bodhi, abre <strong>Mi espacio → Ajustes → Gestión de datos y copias de seguridad</strong>. Exporta una copia JSON, guárdala en un lugar que controles e impórtala en el teléfono nuevo.</p>
+        <p>En el teléfono anterior, abre <strong>Mi espacio → Ajustes → Exportar copia completa (JSON)</strong>. Guarda la copia JSON en un lugar que controles. En el nuevo teléfono, abre el mismo menú y elige «Importar copia de seguridad (JSON)».</p>
       </div>
       <div class="faq-item">
         <h3 class="faq-q">¿Cómo gestiono mi suscripción o recupero una compra?</h3>
@@ -141,17 +144,39 @@
         <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Consulta%20de%20soporte%20de%20Bodhi" class="contact-btn">Escribir al equipo de soporte</a>
       </div>
       </section>
+
+      <section lang="pt-BR" id="portugues" data-view="pt" hidden>
+        <h1>Ajuda e suporte</h1>
+        <h2>Perguntas frequentes</h2>
+        <div class="faq-item">
+          <h3 class="faq-q">Por que os sinos e os lembretes chegam com atraso?</h3>
+          <p>O Android pode adiar tarefas em segundo plano para economizar bateria. Confira a permissão de notificações e o canal de lembretes do Bodhi. Em <strong>Configurações do Android → Apps → Bodhi → Bateria</strong>, veja se há restrições. Se você escolheu receber os lembretes no minuto exato, confira também a permissão de alarmes e lembretes.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">Como transfiro meu diário para outro celular?</h3>
+          <p>No celular antigo, abra <strong>Meu espaço → Configurações → Dados e backup</strong> e toque em “Exportar backup completo (JSON)”. Guarde o arquivo em um local sob seu controle. No novo celular, abra a mesma seção e escolha “Importar backup (JSON)”.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">Como cancelo minha assinatura ou recupero uma compra?</h3>
+          <p>No Google Play, toque na foto do seu perfil e abra <strong>Pagamentos e assinaturas → Assinaturas</strong>. Selecione o Bodhi e siga as instruções para cancelar. Você também pode acessar a página de <a href="https://play.google.com/store/account/subscriptions">Assinaturas do Google Play</a>. Para recuperar compras válidas, escolha “Restaurar compras” no Bodhi com a mesma conta do Google Play.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Fale com a equipe do Bodhi</h3>
+          <p>Envie dúvidas, sugestões e relatos de erros para <code>bodhi.mindfulness.app@gmail.com</code>.</p>
+          <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Pedido%20de%20suporte%20do%20Bodhi" class="contact-btn">Escrever para o suporte</a>
+        </div>
+      </section>
     </div>
   </main>
 
   <footer>
     <p>
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a> |
-      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a> |
-      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a> |
-      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a> |
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a> |
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a> |
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
     </p>
-    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
+    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados." data-pt="© 2026 Bodhi. Todos os direitos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>

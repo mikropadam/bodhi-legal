@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-tr="Bodhi · Kullanım Koşulları" data-en="Bodhi · Terms of Use" data-es="Bodhi · Condiciones de uso">Bodhi — Kullanım Koşulları / Terms of Service</title>
+  <title data-tr="Bodhi · Kullanım Koşulları" data-en="Bodhi · Terms of Use" data-es="Bodhi · Condiciones de uso" data-pt="Bodhi · Termos de uso">Bodhi — Kullanım Koşulları / Terms of Service</title>
   <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Official Terms of Service.">
   <style>
     :root {
@@ -54,6 +54,8 @@
     footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
   </style>
   <style>
+    body { overflow-wrap: anywhere; }
+    @media (max-width: 480px) { .card, .contact-card { padding: 18px; } }
     [hidden] { display: none !important; }
     .lang-switcher { display: flex; gap: 8px; justify-content: center; margin: 14px 0; flex-wrap: wrap; }
     .lang-switcher button { background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 6px; font: inherit; padding: 6px 10px; cursor: pointer; }
@@ -64,17 +66,18 @@
 <body>
   <header>
     <a href="index.html" class="brand">BODHI</a>
-    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma" data-pt="Atenção plena, movimento somático e contemplação do Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
     <div class="lang-switcher" role="group" data-language-picker aria-label="Dil">
       <button type="button" lang="tr" data-language="tr" aria-pressed="true">Türkçe</button>
       <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
       <button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
+      <button type="button" lang="pt-BR" data-language="pt" aria-pressed="false">Português (Brasil)</button>
     </div>
     <nav class="subnav" data-legal-navigation aria-label="Bodhi">
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a>
-      <a href="terms.html" class="active" aria-current="page" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a>
-      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a>
-      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a>
+      <a href="terms.html" class="active" aria-current="page" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a>
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a>
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
     </nav>
   </header>
 
@@ -128,17 +131,32 @@
       <h2>4. Propiedad intelectual</h2>
       <p>Los textos, las ilustraciones y el audio originales de Bodhi están protegidos por derechos de autor. Si necesitas ayuda, visita <a href="support.html">Ayuda y soporte</a>.</p>
       </section>
+
+      <section lang="pt-BR" id="portugues" data-view="pt" hidden>
+        <h1>Termos de uso</h1>
+        <p>Em vigor desde <time datetime="2026-11-15">15 de novembro de 2026</time>. Última atualização em <time datetime="2026-12-08">8 de dezembro de 2026</time>.</p>
+        <h2>1. Aceitação e finalidade</h2>
+        <p>Ao baixar, instalar ou usar o Bodhi, você aceita estes termos. O app destina-se ao uso pessoal e não comercial.</p>
+        <h2>2. Práticas e saúde</h2>
+        <p>O Bodhi não presta serviços de saúde. Os áudios, as meditações e as práticas de yoga e movimento destinam-se à atenção plena e ao bem-estar geral. Não substituem diagnóstico, tratamento ou reabilitação clínica. Respeite seus limites físicos.</p>
+        <h2>3. Compras e assinaturas no Google Play</h2>
+        <p>O Google Play processa os pagamentos. Os planos Anual e Mensal são assinaturas com renovação automática. Você pode gerenciar ou cancelar sua assinatura a qualquer momento em <a href="https://play.google.com/store/account/subscriptions">Assinaturas do Google Play</a>.</p>
+        <p>O Acesso vitalício é uma compra com pagamento único, sem renovação automática. Inclui todo o conteúdo Premium atual e futuro, exceto conteúdos externos vendidos separadamente. Para recuperar uma compra válida, use “Restaurar compras” no Bodhi com a mesma conta do Google Play.</p>
+        <p>Consulte a <a href="privacy.html">Política de privacidade</a> para saber mais sobre a transferência internacional de dados prevista no artigo 9 da Lei de Proteção de Dados Pessoais da Turquia (KVKK).</p>
+        <h2>4. Propriedade intelectual</h2>
+        <p>Os textos, as ilustrações, incluindo as representações de monges, e as gravações de áudio originais do Bodhi são protegidos por direitos autorais. Se precisar de ajuda, acesse a página de <a href="support.html">suporte</a>.</p>
+      </section>
     </div>
   </main>
 
   <footer>
     <p>
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a> |
-      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a> |
-      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a> |
-      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a> |
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a> |
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a> |
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
     </p>
-    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
+    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados." data-pt="© 2026 Bodhi. Todos os direitos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-tr="Bodhi · Gizlilik ve Destek" data-en="Bodhi · Privacy and Support" data-es="Bodhi · Privacidad y ayuda">Bodhi · Gizlilik ve Destek</title>
+  <title data-tr="Bodhi · Gizlilik ve Destek" data-en="Bodhi · Privacy and Support" data-es="Bodhi · Privacidad y ayuda" data-pt="Bodhi · Privacidade e suporte">Bodhi · Gizlilik ve Destek</title>
   <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Privacy Policy, Terms of Service, Data Deletion Instructions, and Support.">
   <style>
     :root {
@@ -22,6 +22,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
+      overflow-wrap: anywhere;
       background-color: var(--bg);
       color: var(--text);
       font-family: system-ui, sans-serif;
@@ -48,6 +49,8 @@
       gap: 12px;
     }
     .lang-switcher {
+      flex-wrap: wrap;
+      justify-content: center;
       display: inline-flex;
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--card-border);
@@ -334,26 +337,27 @@
       <button type="button" lang="tr" class="lang-btn active" data-language="tr" aria-pressed="true">Türkçe</button>
       <button type="button" lang="en" class="lang-btn" data-language="en" aria-pressed="false">English</button>
       <button type="button" lang="es" class="lang-btn" data-language="es" aria-pressed="false">Español</button>
+      <button type="button" lang="pt-BR" class="lang-btn" data-language="pt" aria-pressed="false">Português (Brasil)</button>
     </div>
     </div>
     <div class="brand-container">
       <div class="brand">BODHI</div>
     </div>
-    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement & Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma">
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement & Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma" data-pt="Atenção plena, movimento somático e contemplação do Dharma">
       Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü
     </div>
     <nav class="tabs-nav" data-legal-navigation aria-label="Bodhi">
       <a href="#privacy" class="tab-btn active">
-        <span data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</span>
+        <span data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</span>
       </a>
       <a href="#terms" class="tab-btn">
-        <span data-tr="Kullanım Koşulları" data-en="Terms of Service" data-es="Condiciones de uso">Kullanım Koşulları</span>
+        <span data-tr="Kullanım Koşulları" data-en="Terms of Service" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</span>
       </a>
       <a href="#deletion" class="tab-btn">
-        <span data-tr="Veri Silme Talebi" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme Talebi</span>
+        <span data-tr="Veri Silme Talebi" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme Talebi</span>
       </a>
       <a href="#support" class="tab-btn">
-        <span data-tr="Destek & İletişim" data-en="Support & Help" data-es="Ayuda y soporte">Destek & İletişim</span>
+        <span data-tr="Destek & İletişim" data-en="Support & Help" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek & İletişim</span>
       </a>
     </nav>
   </header>
@@ -362,8 +366,9 @@
     <!-- TAB: PRIVACY POLICY -->
     <div id="tab-privacy" class="panel active">
       <div class="card">
-        <h1 data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</h1>
-        <p><strong data-tr="Son Güncelleme / Yürürlük:" data-en="Last Updated / Effective Date:" data-es="Última actualización y entrada en vigor:">Son Güncelleme / Yürürlük:</strong> <time datetime="2026-11-15" data-tr="15 Kasım 2026" data-en="15 November 2026" data-es="15 de noviembre de 2026">15 Kasım 2026</time></p>
+        <h1 data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</h1>
+        <p><strong data-tr="Yürürlük tarihi" data-en="Effective date" data-es="Fecha de entrada en vigor" data-pt="Em vigor desde">Yürürlük tarihi</strong> <time datetime="2026-11-21" data-tr="21 Kasım 2026" data-en="21 November 2026" data-es="21 de noviembre de 2026" data-pt="21 de novembro de 2026">21 Kasım 2026</time><br>
+        <strong data-tr="Son güncelleme" data-en="Last updated" data-es="Última actualización" data-pt="Última atualização">Son güncelleme</strong> <time datetime="2026-12-08" data-tr="8 Aralık 2026" data-en="8 December 2026" data-es="8 de diciembre de 2026" data-pt="8 de dezembro de 2026">8 Aralık 2026</time></p>
 
         <!-- TR Content -->
         <div data-view="tr" lang="tr">
@@ -401,7 +406,7 @@
           <p>Bodhi, 13 yaşın (veya bulunduğunuz ülkedeki yasal yaş sınırının) altındaki çocukları doğrudan hedeflememekte ve çocuklara ait kimliği belirli verileri bilerek toplamamaktadır.</p>
 
           <h2>6. Haklarınız ve Veri Silme</h2>
-          <p>Tüm kişisel verilerinizi dilediğiniz an <strong>Benim &rarr; Ayarlar &rarr; Verileri Sıfırla</strong> adımıyla cihazınızdan anında ve kalıcı olarak silebilirsiniz.</p>
+          <p>Cihazdaki Bodhi kayıtlarını <strong>Benim → Ayarlar → Tüm Verileri Kalıcı Olarak Sil</strong> ile silebilirsiniz. <a href="privacy.html">Gizlilik politikasının tamamını okuyun</a>.</p>
         </div>
 
         <!-- EN Content -->
@@ -440,7 +445,7 @@
           <p>Bodhi is intended for general audiences and does not knowingly collect personally identifiable information from children under 13 (or under applicable local age thresholds).</p>
 
           <h2>6. User Rights & Data Deletion</h2>
-          <p>You maintain complete control. You can permanently erase all stored local data at any time via <strong>Me &rarr; Settings &rarr; Reset Data</strong>.</p>
+          <p>To clear local records, open <strong>Me → Settings → Delete All Data</strong>. Read the <a href="privacy.html">full privacy policy</a> for details.</p>
         </div>
         <div data-view="es" lang="es" hidden>
           <div class="info-box"><strong>Resumen.</strong> Bodhi prioriza la privacidad y el uso sin conexión. El diario, los compromisos, las reflexiones y los registros de meditación se guardan en tu dispositivo. Bodhi no transmite automáticamente tus reflexiones, no las usa para crear perfiles ni las vende.</div>
@@ -471,7 +476,33 @@
           <p>Bodhi está dirigido al público general y no recopila deliberadamente datos que permitan identificar a menores de 13 años o de la edad mínima aplicable en su jurisdicción.</p>
 
           <h2>6. Derechos y eliminación de datos</h2>
-          <p>Para borrar los datos guardados en el dispositivo, abre <strong>Mi espacio → Ajustes → Restablecer todos los datos</strong>. Consulta las <a href="deletion.html">instrucciones de eliminación de datos</a> para conocer el alcance del restablecimiento y solicitar la eliminación de datos de verificación de compras.</p>
+          <p>Para borrar los datos guardados en el dispositivo, abre <strong>Mi espacio → Ajustes → Eliminar todos los datos</strong>. Consulta las <a href="deletion.html">instrucciones de eliminación de datos</a> para conocer el alcance del restablecimiento y solicitar la eliminación de datos de verificación de compras.</p>
+        </div>
+        <div data-view="pt" lang="pt-BR" hidden>
+          <div class="info-box">O Bodhi prioriza a privacidade e o uso offline. Suas reflexões, seu diário, seus compromissos e registros de meditação e sono ficam no dispositivo. O Bodhi não os transmite automaticamente, não os rastreia, não cria perfis com eles nem os vende.</div>
+          <h2>1. Privacidade e controle dos dados</h2>
+          <p>Emre Gürsoy é o controlador dos dados pessoais. Para fazer uma solicitação, escreva para <a href="mailto:mikropadamtr@gmail.com">mikropadamtr@gmail.com</a>. A <a href="privacy.html">Política de privacidade completa</a> explica seus direitos e a verificação de compras fora da Turquia.</p>
+          <h2>2. Dados e armazenamento</h2>
+          <ul>
+            <li>O diário, os estados de humor e as reflexões ficam no banco de dados local Hive, com criptografia AES-256 (HiveAesCipher). O Android Keystore protege a chave.</li>
+            <li>Seus compromissos e o acompanhamento de suas intenções ficam no armazenamento local criptografado.</li>
+            <li>Os termos favoritos, o histórico de práticas e as sequências de dias ficam no dispositivo.</li>
+            <li>O Google Play Billing processa os pagamentos. Para verificar o acesso Premium, a RevenueCat trata um identificador de usuário pseudonimizado do app, o histórico de compras e os tokens de compra da loja, transmitidos por HTTPS. O Bodhi não recebe nem armazena os dados do seu cartão.</li>
+            <li>O Bodhi não usa SDKs de publicidade ou de análise comportamental de terceiros.</li>
+          </ul>
+          <h2>3. Permissões do dispositivo</h2>
+          <ul>
+            <li>No Android 13 ou superior, o Bodhi pede a permissão <code>POST_NOTIFICATIONS</code> para enviar os lembretes de atenção plena, reflexão e sono que você configurar.</li>
+            <li>Por padrão, os lembretes de rituais são agendados para um horário aproximado. Se você ativar “Receber no minuto escolhido” em Configurações, o Bodhi solicitará o acesso especial <code>SCHEDULE_EXACT_ALARM</code> no Android 12 ou superior. Com a opção desativada ou sem esse acesso, o horário é aproximado e o Android pode atrasar a entrega.</li>
+            <li><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> permite continuar a reprodução de áudios de meditação, sinos e sons para dormir com a tela desligada ou em segundo plano.</li>
+            <li><code>RECEIVE_BOOT_COMPLETED</code> permite reagendar seus lembretes quando o dispositivo é reiniciado.</li>
+          </ul>
+          <h2>4. Saúde e orientação médica</h2>
+          <div class="warning-box">O Bodhi não é um dispositivo médico nem presta serviços de saúde. Os sinos de meditação, as práticas de respiração e o yoga somático destinam-se ao relaxamento e ao bem-estar. Não substituem diagnóstico, tratamento clínico ou psicoterapia. Se você tiver ansiedade intensa, depressão clínica ou problemas físicos, procure um profissional de saúde qualificado.</div>
+          <h2>5. Privacidade de crianças</h2>
+          <p>O Bodhi não é voltado a crianças com menos de 13 anos ou da idade mínima aplicável no país. Não coletamos intencionalmente dados que identifiquem essas crianças.</p>
+          <h2>6. Seus direitos e a exclusão de dados</h2>
+          <p>Você pode apagar os registros locais a qualquer momento em <strong>Meu espaço → Configurações → Apagar todos os dados</strong>. Veja as <a href="deletion.html">instruções de exclusão</a> para saber o que acontece com cópias externas e registros de compras.</p>
         </div>
       </div>
     </div>
@@ -479,8 +510,8 @@
     <!-- TAB: TERMS OF SERVICE -->
     <div id="tab-terms" class="panel">
       <div class="card">
-        <h1 data-tr="Kullanım Koşulları" data-en="Terms of Service" data-es="Condiciones de uso">Kullanım Koşulları</h1>
-        <p><strong data-tr="Yürürlük Tarihi:" data-en="Effective Date:" data-es="Fecha de entrada en vigor:">Yürürlük Tarihi:</strong> <time datetime="2026-11-15" data-tr="15 Kasım 2026" data-en="15 November 2026" data-es="15 de noviembre de 2026">15 Kasım 2026</time></p>
+        <h1 data-tr="Kullanım Koşulları" data-en="Terms of Service" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</h1>
+        <p><strong data-tr="Yürürlük Tarihi:" data-en="Effective Date:" data-es="Fecha de entrada en vigor:" data-pt="Em vigor desde">Yürürlük Tarihi:</strong> <time datetime="2026-11-15" data-tr="15 Kasım 2026" data-en="15 November 2026" data-es="15 de noviembre de 2026" data-pt="15 de novembro de 2026">15 Kasım 2026</time></p>
 
         <!-- TR Content -->
         <div data-view="tr" lang="tr">
@@ -496,7 +527,7 @@
           <h2>4. Ücretli Abonelikler ve İptal Koşulları</h2>
           <p>Bodhi, bazı gelişmiş ses manzaraları ve seansları için opsiyonel Premium abonelikler sunabilir. Tüm ödeme işlemleri <strong>Google Play Faturalandırma Sistemi</strong> güvencesiyle yürütülür.</p>
           <ul>
-            <li>Abonelikler, cari dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir.</li>
+            <li>Aylık ve yıllık abonelikler iptal edilene kadar otomatik olarak yenilenir. Ömür boyu erişim tek ödemelidir.</li>
             <li>Aboneliğinizi dilediğiniz zaman Google Play Store uygulamasındaki <strong>Ödemeler ve Abonelikler</strong> bölümünden veya <a href="https://play.google.com/store/account/subscriptions" target="_blank" style="color: var(--gold);">Google Play Abonelik Yöneticisi</a> üzerinden iptal edebilirsiniz.</li>
             <li>İptal durumunda mevcut fatura dönemi sonuna kadar Premium erişiminiz devam eder.</li>
           </ul>
@@ -519,7 +550,7 @@
           <h2>4. In-App Subscriptions & Cancellation</h2>
           <p>Optional Premium features are billed securely through the <strong>Google Play Billing System</strong>.</p>
           <ul>
-            <li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing cycle.</li>
+            <li>Monthly and annual subscriptions renew automatically until cancelled. Lifetime access is a one-time purchase.</li>
             <li>You can manage or cancel your subscription at any time via Google Play Store &rarr; Payments & Subscriptions or directly via the <a href="https://play.google.com/store/account/subscriptions" target="_blank" style="color: var(--gold);">Google Play Subscriptions Center</a>.</li>
             <li>Upon cancellation, you maintain full access until the end of the current pre-paid cycle.</li>
           </ul>
@@ -540,7 +571,7 @@
           <h2>4. Suscripciones y compras</h2>
           <p>Google Play Billing cobra las funciones opcionales de Premium.</p>
           <ul>
-            <li>Las suscripciones se renuevan automáticamente salvo que las canceles al menos 24 horas antes de que termine el periodo de facturación vigente.</li>
+            <li>Las suscripciones mensuales y anuales se renuevan automáticamente hasta que las canceles.</li>
             <li>Puedes gestionar o cancelar una suscripción en <a href="https://play.google.com/store/account/subscriptions">Suscripciones de Google Play</a>.</li>
             <li>Si cancelas, conservas el acceso hasta el final del periodo que ya pagaste.</li>
             <li>El acceso de por vida se adquiere mediante un pago único. Para recuperar compras que cumplan los requisitos, usa «Restaurar compras» en Bodhi con la cuenta de Google Play correspondiente.</li>
@@ -549,15 +580,33 @@
           <h2>5. Limitación de responsabilidad</h2>
           <p>La aplicación se ofrece tal como está y según disponibilidad, sin garantías de ningún tipo. Consulta las <a href="terms.html">Condiciones de uso completas</a> para obtener más información.</p>
         </div>
+        <div data-view="pt" lang="pt-BR" hidden>
+          <h2>1. Aceitação dos termos</h2>
+          <p>Ao baixar, instalar ou usar o Bodhi, você aceita estes termos. Se não concordar, interrompa o uso e desinstale o app.</p>
+          <h2>2. Finalidade do serviço</h2>
+          <p>O Bodhi oferece práticas de atenção plena, meditação e respiração, o Dicionário do Dharma e exercícios leves de yoga somático. O Bodhi não presta serviços de saúde. O conteúdo destina-se à atenção plena e ao relaxamento. Não substitui diagnóstico ou tratamento médico nem garante resultados. Respeite seus limites físicos.</p>
+          <h2>3. Propriedade intelectual</h2>
+          <p>O código, os textos, os desenhos, as composições sonoras e as ilustrações originais do Bodhi, incluindo as representações de monges e as imagens sobre o Tibete e o Dharma, são protegidos por direitos autorais. É proibido copiar, reproduzir ou usar esse material para fins comerciais sem autorização prévia por escrito.</p>
+          <h2>4. Assinaturas, compras e cancelamento</h2>
+          <p>O Google Play Billing processa os pagamentos dos recursos opcionais do Premium.</p>
+          <ul>
+            <li>As assinaturas Anual e Mensal se renovam automaticamente até o cancelamento.</li>
+            <li>Você pode gerenciar ou cancelar sua assinatura a qualquer momento em <a href="https://play.google.com/store/account/subscriptions">Assinaturas do Google Play</a>.</li>
+            <li>Se cancelar, você mantém o acesso até o fim do período já pago.</li>
+            <li>O Acesso vitalício é uma compra com pagamento único, sem renovação automática. Inclui todo o conteúdo Premium atual e futuro, exceto conteúdos externos vendidos separadamente. Para recuperar uma compra válida, use “Restaurar compras” no Bodhi com a mesma conta do Google Play.</li>
+          </ul>
+          <h2>5. Limitação de responsabilidade</h2>
+          <p>O app é oferecido no estado em que se encontra e conforme a disponibilidade, sem garantia de funcionamento ininterrupto ou de que você alcançará seus objetivos pessoais. Consulte os <a href="terms.html">Termos de uso completos</a>.</p>
+        </div>
       </div>
     </div>
 
     <!-- TAB: DATA DELETION REQUEST (GOOGLE PLAY REQUIREMENT) -->
     <div id="tab-deletion" class="panel">
       <div class="card">
-        <span class="badge badge-google" data-tr="Google Play Veri Güvenliği Standardı" data-en="Google Play Data Safety Standard" data-es="Estándar de seguridad de los datos de Google Play">Google Play Veri Güvenliği Standardı</span>
-        <h1 data-tr="Veri Silme Talebi ve Yönergeleri" data-en="Data Deletion Instructions & Request" data-es="Instrucciones y solicitud de eliminación de datos">Veri Silme Talebi ve Yönergeleri</h1>
-        <p><strong data-tr="Politika Uyumluluğu:" data-en="Policy Compliance:" data-es="Cumplimiento:">Politika Uyumluluğu:</strong> <span data-tr="Google Play kullanıcı verileri ve hesap silme politikası" data-en="Google Play User Data &amp; Account Deletion Policy" data-es="Política de Google Play sobre datos de usuario y eliminación de cuentas">Google Play User Data &amp; Account Deletion Policy</span></p>
+        <span class="badge badge-google" data-tr="Google Play Veri Güvenliği Standardı" data-en="Google Play Data Safety Standard" data-es="Estándar de seguridad de los datos de Google Play" data-pt="Padrão de segurança dos dados do Google Play">Google Play Veri Güvenliği Standardı</span>
+        <h1 data-tr="Veri Silme Talebi ve Yönergeleri" data-en="Data Deletion Instructions & Request" data-es="Instrucciones y solicitud de eliminación de datos" data-pt="Como apagar dados ou solicitar a exclusão">Veri Silme Talebi ve Yönergeleri</h1>
+        <p><strong data-tr="Politika Uyumluluğu:" data-en="Policy Compliance:" data-es="Cumplimiento:" data-pt="Conformidade com a">Politika Uyumluluğu:</strong> <span data-tr="Google Play kullanıcı verileri ve hesap silme politikası" data-en="Google Play User Data &amp; Account Deletion Policy" data-es="Política de Google Play sobre datos de usuario y eliminación de cuentas" data-pt="política do Google Play sobre dados do usuário e exclusão de contas">Google Play User Data &amp; Account Deletion Policy</span></p>
 
         <!-- TR Content -->
         <div data-view="tr" lang="tr">
@@ -571,12 +620,12 @@
             <li>Bodhi uygulamasını açın.</li>
             <li>Alt menüden <strong>Benim</strong> sekmesine dokunun.</li>
             <li><strong>Ayarlar</strong> (çark simgesi) bölümünü açın.</li>
-            <li>Sayfanın altındaki <strong>Verileri Sıfırla</strong> butonuna dokunun ve onaylayın.</li>
+            <li><strong>Tüm Verileri Kalıcı Olarak Sil</strong> seçeneğine dokunun ve onaylayın.</li>
           </ol>
-          <p>Bu işlem yerel veritabanındaki tüm kayıtları geri döndürülemez biçimde yok eder.</p>
+          <p>Uygulama, temizlenemeyen kayıtları bildirir. Başka bir uygulamada veya klasörde sakladığınız kopyaları oradan silin.</p>
 
           <h2>2. Uygulamayı Cihazdan Kaldırarak Silme</h2>
-          <p>Bodhi sunucularında herhangi bir kullanıcı profili veya verisi tutulmadığından, uygulamayı telefonunuzdan kaldırdığınızda Android işletim sistemi uygulamaya ait tüm verileri cihazınızdan tamamen ve kalıcı olarak temizler.</p>
+          <p>Uygulamayı kaldırmak Bodhi’nin cihazdaki uygulama alanını temizler. Google Play ve RevenueCat kayıtları korunur. Bu işlem aboneliği iptal etmez. <a href="deletion.html">Satın alma doğrulama verileri için silme talimatlarını okuyun</a>.</p>
 
           <h2>3. Uzaktan Destek ve Manuel Doğrulama Talebi</h2>
           <p>Verilerinizin silinmesiyle ilgili herhangi bir sorunuz varsa veya geliştirici ekibimizden teyit almak isterseniz destek adresimize talep iletebilirsiniz:</p>
@@ -600,12 +649,12 @@
             <li>Open the Bodhi app.</li>
             <li>Navigate to the <strong>Me</strong> tab from the bottom navigation.</li>
             <li>Select <strong>Settings</strong>.</li>
-            <li>Scroll down and tap <strong>Reset Data</strong> and confirm.</li>
+            <li>Tap <strong>Delete All Data</strong> and confirm.</li>
           </ol>
-          <p>This action irrevocably purges all local storage boxes.</p>
+          <p>Bodhi reports any records it could not clear. Delete copies saved outside Bodhi from the app or folder where you saved them.</p>
 
-          <h2>2. Complete Deletion via Uninstall</h2>
-          <p>Because Bodhi does not maintain remote cloud user accounts, uninstalling Bodhi from your Android device immediately purges all application sandbox data from your hardware.</p>
+          <h2>2. Uninstalling Bodhi</h2>
+          <p>Uninstalling Bodhi clears its local app storage. Google Play and RevenueCat records remain, and uninstalling does not cancel a subscription. See the <a href="deletion.html">deletion instructions for purchase verification data</a>.</p>
 
           <h2>3. Web Deletion Request & Assistance</h2>
           <p>If you have any questions or require developer confirmation regarding data handling, contact us directly:</p>
@@ -622,7 +671,7 @@
           <h2>1. Eliminar los registros desde Bodhi</h2>
           <ol class="step-list">
             <li>Abre Bodhi y entra en <strong>Mi espacio</strong>.</li>
-            <li>Abre <strong>Ajustes</strong> y selecciona <strong>Restablecer todos los datos</strong>.</li>
+            <li>Abre <strong>Ajustes</strong> y selecciona <strong>Eliminar todos los datos</strong>.</li>
             <li>Confirma para borrar los datos que guarda la aplicación.</li>
           </ol>
           <p>Bodhi te avisa si no pudo borrar alguna parte del almacenamiento. Para borrar archivos compartidos o guardados fuera de Bodhi, usa la aplicación o carpeta correspondiente.</p>
@@ -638,14 +687,28 @@
             <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos%20de%20Bodhi" class="contact-btn">Enviar la solicitud por correo</a>
           </div>
         </div>
+        <div data-view="pt" lang="pt-BR" hidden>
+          <div class="info-box">O Bodhi prioriza o uso offline e não exige uma conta própria. Você controla os registros pessoais armazenados no dispositivo.</div>
+          <h2>1. Apagar os dados pelo app</h2>
+          <p>Abra o Bodhi, toque em <strong>Meu espaço → Configurações → Apagar todos os dados</strong> e confirme. Essa ação apaga permanentemente registros locais, incluindo o diário, os compromissos, os favoritos, o histórico de leituras e as configurações. O app avisa se não conseguir apagar algum dado.</p>
+          <h2>2. Desinstalar o app</h2>
+          <p>Ao desinstalar o Bodhi, o Android apaga os dados da área de armazenamento do app. Apague as cópias externas no app ou na pasta onde foram salvas.</p>
+          <h2>3. Pedir ajuda ou solicitar a exclusão de registros</h2>
+          <p>Para esclarecer dúvidas ou pedir a exclusão de dados de verificação de compras na RevenueCat, consulte as <a href="deletion.html">instruções completas</a> ou escreva para o suporte. A exclusão de registros não cancela a assinatura. Para gerenciá-la, acesse <a href="https://play.google.com/store/account/subscriptions">Assinaturas do Google Play</a>.</p>
+          <div class="contact-card">
+            <h3>Solicitar a exclusão de dados</h3>
+            <p>Escreva para <code>bodhi.mindfulness.app@gmail.com</code> com o assunto “Exclusão de dados do Bodhi”.</p>
+            <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Exclus%C3%A3o%20de%20dados%20do%20Bodhi" class="contact-btn">Enviar pedido por e-mail</a>
+          </div>
+        </div>
       </div>
     </div>
 
     <!-- TAB: SUPPORT & HELP -->
     <div id="tab-support" class="panel">
       <div class="card">
-        <h1 data-tr="Destek & Sıkça Sorulan Sorular" data-en="Support & FAQ" data-es="Ayuda y preguntas frecuentes">Destek & Sıkça Sorulan Sorular</h1>
-        <p><strong data-tr="Yardım Merkezi:" data-en="Help Center:" data-es="Centro de ayuda:">Yardım Merkezi:</strong> <span data-tr="Bodhi Kullanıcı Rehberi" data-en="Bodhi User Guide" data-es="Guía de Bodhi">Bodhi Kullanıcı Rehberi</span></p>
+        <h1 data-tr="Destek & Sıkça Sorulan Sorular" data-en="Support & FAQ" data-es="Ayuda y preguntas frecuentes" data-pt="Suporte e perguntas frequentes">Destek & Sıkça Sorulan Sorular</h1>
+        <p><strong data-tr="Yardım Merkezi:" data-en="Help Center:" data-es="Centro de ayuda:" data-pt="Central de ajuda do">Yardım Merkezi:</strong> <span data-tr="Bodhi Kullanıcı Rehberi" data-en="Bodhi User Guide" data-es="Guía de Bodhi" data-pt="Bodhi">Bodhi Kullanıcı Rehberi</span></p>
 
         <!-- TR Content -->
         <div data-view="tr" lang="tr">
@@ -653,12 +716,12 @@
           
           <div class="faq-item">
             <div class="faq-q">Bildirim sesleri veya sabah çanı zamanında çalmıyor, ne yapmalıyım?</div>
-            <p>Android'in agresif pil tasarruf optimizasyonu alarmları geciktirebilir. Çözüm için: <em>Cihaz Ayarları &rarr; Uygulamalar &rarr; Bodhi &rarr; Pil &rarr; Kısıtlanmamış (Unrestricted)</em> seçeneğini işaretleyiniz. Ayrıca <strong>Alarmlar ve Hatırlatıcılar</strong> izninin açık olduğundan emin olunuz.</p>
+            <p>Android pil tasarrufu için bildirimleri geciktirebilir. Bildirim izinlerini ve pil ayarlarını kontrol edin. Tam zamanında bildirim seçtiyseniz Alarmlar ve hatırlatıcılar iznini de kontrol edin.</p>
           </div>
 
           <div class="faq-item">
             <div class="faq-q">Telefonumu değiştirdiğimde günlüklerim aktarılır mı?</div>
-            <p>Bodhi maksimum gizlilik için çevrimdışı çalışır. İleride veri kaybı yaşamamak için <em>Benim &rarr; Ayarlar &rarr; Verileri Dışa Aktar</em> seçeneğiyle yedeğinizi alabilir ve yeni cihazınıza içe aktarabilirsiniz.</p>
+            <p>Eski cihazda <strong>Benim → Ayarlar → Tam Yedek Dışa Aktar (JSON)</strong> ile yedeğinizi alın. Dosyayı güvenli bir yerde saklayın. Yeni cihazda aynı menüden “Yedek İçe Aktar (JSON)” seçeneğini kullanın.</p>
           </div>
 
           <div class="faq-item">
@@ -680,12 +743,12 @@
           
           <div class="faq-item">
             <div class="faq-q">Notification bells or morning alerts are delayed, how do I fix this?</div>
-            <p>Android battery optimizations can sometimes defer scheduled background jobs. To ensure punctual chimes: Go to <em>Android Settings &rarr; Apps &rarr; Bodhi &rarr; Battery &rarr; Unrestricted</em>. Additionally, ensure <strong>Alarms & Reminders</strong> permission is granted.</p>
+            <p>Android may delay notifications to save battery. Check battery settings and notification permissions. If you chose exact reminders, also check the Alarms &amp; reminders permission.</p>
           </div>
 
           <div class="faq-item">
             <div class="faq-q">Are my journal reflections backed up when I switch phones?</div>
-            <p>Bodhi functions offline-first for uncompromising privacy. You can safely create an export archive via <em>Me &rarr; Settings &rarr; Export Data</em> and restore it onto your new device.</p>
+            <p>On your old phone, go to <strong>Me → Settings → Export Complete Backup (JSON)</strong>. Save the file somewhere you control. On the new phone, open the same menu and choose “Import Backup (JSON)”.</p>
           </div>
 
           <div class="faq-item">
@@ -708,7 +771,7 @@
           </div>
           <div class="faq-item">
             <h3 class="faq-q">¿Cómo traslado mi diario a un teléfono nuevo?</h3>
-            <p>Abre <strong>Mi espacio → Ajustes</strong>, usa «Exportar datos (JSON)» y guarda el archivo en un lugar que controles. Después, impórtalo en el teléfono nuevo.</p>
+            <p>En el teléfono anterior, abre <strong>Mi espacio → Ajustes → Exportar copia completa (JSON)</strong>. Guarda la copia JSON en un lugar que controles. En el nuevo teléfono, abre el mismo menú y elige «Importar copia de seguridad (JSON)».</p>
           </div>
           <div class="faq-item">
             <h3 class="faq-q">¿Cómo cancelo mi suscripción?</h3>
@@ -720,18 +783,40 @@
             <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Consulta%20de%20soporte%20de%20Bodhi" class="contact-btn">Escribir al equipo de soporte</a>
           </div>
         </div>
+        <div data-view="pt" lang="pt-BR" hidden>
+          <h2>Perguntas frequentes</h2>
+          <div class="faq-item">
+            <h3 class="faq-q">Por que os sinos e os lembretes chegam com atraso?</h3>
+            <p>O Android pode adiar tarefas em segundo plano para economizar bateria. Confira a permissão de notificações e o canal de lembretes do Bodhi. Em <strong>Configurações do Android → Apps → Bodhi → Bateria</strong>, veja se há restrições. Se você escolheu receber os lembretes no minuto exato, confira também a permissão de alarmes e lembretes.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Como transfiro meu diário para outro celular?</h3>
+            <p>No celular antigo, abra <strong>Meu espaço → Configurações → Dados e backup</strong> e toque em “Exportar backup completo (JSON)”. Guarde o arquivo em um local sob seu controle. No novo celular, abra a mesma seção e escolha “Importar backup (JSON)”.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q">Como cancelo minha assinatura ou recupero uma compra?</h3>
+            <p>No Google Play, toque na foto do seu perfil e abra <strong>Pagamentos e assinaturas → Assinaturas</strong>. Selecione o Bodhi e siga as instruções para cancelar. Você também pode acessar a página de <a href="https://play.google.com/store/account/subscriptions">Assinaturas do Google Play</a>. Para recuperar compras válidas, escolha “Restaurar compras” no Bodhi com a mesma conta do Google Play.</p>
+          </div>
+          <p>Consulte também a <a href="support.html">página de ajuda e suporte</a>.</p>
+          <div class="contact-card">
+            <h3>Fale com a equipe do Bodhi</h3>
+            <p>Envie dúvidas, sugestões e relatos de erros para <code>bodhi.mindfulness.app@gmail.com</code>.</p>
+            <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Pedido%20de%20suporte%20do%20Bodhi" class="contact-btn">Escrever para o suporte</a>
+          </div>
+        </div>
       </div>
     </div>
   </main>
 
   <footer>
     <div class="footer-links">
-      <a href="#privacy" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad">Gizlilik Politikası</a>
-      <a href="#terms" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso">Kullanım Koşulları</a>
-      <a href="#deletion" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos">Veri Silme</a>
-      <a href="#support" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte">Destek</a>
+      <a href="legal/index.html" data-tr="Yasal sayfalar" data-en="Legal pages" data-es="Páginas legales" data-pt="Páginas legais">Yasal sayfalar</a>
+      <a href="#privacy" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a>
+      <a href="#terms" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a>
+      <a href="#deletion" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a>
+      <a href="#support" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
     </div>
-    <p data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
+    <p data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados." data-pt="© 2026 Bodhi. Todos os direitos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
   </footer>
 
   <script>
