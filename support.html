@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-tr="Bodhi · Destek" data-en="Bodhi · Support" data-es="Bodhi · Ayuda y soporte" data-pt="Bodhi · Ajuda e suporte">Bodhi — Destek &amp; Yardım Merkezi / Support</title>
-  <meta name="description" content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Support, FAQ & Contact.">
+  <title data-tr="Bodhi · Destek" data-en="Bodhi · Support" data-es="Bodhi · Ayuda y soporte" data-pt="Bodhi · Ajuda e suporte" data-fr="Bodhi · Aide et assistance">Bodhi — Destek &amp; Yardım Merkezi / Support</title>
+  <meta name="description" data-description-fr="Obtenez de l’aide pour les rappels, le transfert de votre journal et vos achats, ou contactez l’équipe de Bodhi." content="Bodhi: Mindfulness, Somatic Movement & Dharma Contemplation. Support, FAQ & Contact.">
   <style>
     :root {
       --bg: #0C0A09;
@@ -56,6 +56,7 @@
     .contact-btn { display: inline-block; margin-top: 14px; background: var(--gold); color: #0C0A09; font-weight: 700; padding: 10px 26px; border-radius: 24px; text-decoration: none; }
     footer { background: #080706; border-top: 1px solid var(--card-border); text-align: center; padding: 28px 20px; color: var(--text-muted); font-size: 0.88rem; }
     footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
+    [data-language], [data-legal-navigation] a, .contact-btn { max-width: 100%; overflow-wrap: anywhere; }
   </style>
   <style>
     body { overflow-wrap: anywhere; }
@@ -65,23 +66,24 @@
     .lang-switcher button { background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 6px; font: inherit; padding: 6px 10px; cursor: pointer; }
     .lang-switcher button[aria-pressed="true"] { color: var(--gold); font-weight: bold; }
   </style>
-  <script src="legal-language.js" defer></script>
+  <script src="legal-language.js"></script>
 </head>
 <body>
   <header>
     <a href="index.html" class="brand">BODHI</a>
-    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma" data-pt="Atenção plena, movimento somático e contemplação do Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
+    <div class="tagline" data-tr="Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü" data-en="Mindfulness, Somatic Movement &amp; Dharma Contemplation" data-es="Atención plena, movimiento somático y contemplación del Dharma" data-pt="Atenção plena, movimento somático e contemplação do Dharma" data-fr="Pleine conscience, mouvement somatique et contemplation du Dharma">Bilinçli Farkındalık, Somatik Hareket ve Dharma Tefekkürü</div>
     <div class="lang-switcher" role="group" data-language-picker aria-label="Dil">
       <button type="button" lang="tr" data-language="tr" aria-pressed="true">Türkçe</button>
       <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
       <button type="button" lang="es" data-language="es" aria-pressed="false">Español</button>
       <button type="button" lang="pt-BR" data-language="pt" aria-pressed="false">Português (Brasil)</button>
+      <button type="button" lang="fr" data-language="fr" aria-pressed="false">Français</button>
     </div>
     <nav class="subnav" data-legal-navigation aria-label="Bodhi">
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a>
-      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a>
-      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a>
-      <a href="support.html" class="active" aria-current="page" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade" data-fr="Politique de confidentialité">Gizlilik Politikası</a>
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso" data-fr="Conditions d’utilisation">Kullanım Koşulları</a>
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados" data-fr="Suppression des données">Veri Silme</a>
+      <a href="support.html" class="active" aria-current="page" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte" data-fr="Aide et assistance">Destek</a>
     </nav>
   </header>
 
@@ -166,17 +168,41 @@
           <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Pedido%20de%20suporte%20do%20Bodhi" class="contact-btn">Escrever para o suporte</a>
         </div>
       </section>
+
+      <section lang="fr" id="francais" data-view="fr" hidden>
+        <h1>Aide et assistance</h1>
+        <h2>Questions fréquentes</h2>
+        <div class="faq-item">
+          <h3 class="faq-q">Pourquoi les cloches et les rappels arrivent-ils en retard ?</h3>
+          <p>Android peut retarder les tâches en arrière-plan pour économiser la batterie. Vérifiez l’autorisation d’envoyer des notifications et le canal de rappels de Bodhi. Dans <strong>Paramètres Android → Applications → Bodhi → Batterie</strong>, vérifiez si des restrictions sont activées. Si vous avez choisi « Recevoir les rappels à la minute choisie », vérifiez aussi l’autorisation relative aux alarmes et aux rappels.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">Comment transférer mon journal sur un autre téléphone ?</h3>
+          <p>Sur votre ancien téléphone, ouvrez <strong>Mon espace → Paramètres généraux → 5. Gestion des données et sauvegarde</strong>. Touchez « Exporter une sauvegarde complète (JSON) », puis « Exporter ». Conservez le fichier dans un emplacement auquel vous contrôlez l’accès.</p>
+          <p>Sur votre nouveau téléphone, ouvrez la même section et touchez « Importer une sauvegarde (JSON) », puis « Choisir un fichier de sauvegarde ». Sélectionnez le fichier, vérifiez le mode d’importation et touchez « Importer ».</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">Comment résilier mon abonnement ou récupérer un achat ?</h3>
+          <p>Dans Google Play, touchez votre photo de profil et ouvrez <strong>Paiements et abonnements → Abonnements</strong>. Sélectionnez Bodhi et suivez les instructions de résiliation. Vous pouvez aussi ouvrir directement la rubrique <a href="https://play.google.com/store/account/subscriptions">Abonnements de Google Play</a>.</p>
+          <p>Pour récupérer un achat valide, utilisez le même compte Google Play. Dans Bodhi, ouvrez <strong>Mon espace → Paramètres généraux → Bodhi Premium</strong> et choisissez « Restaurer les achats ».</p>
+        </div>
+        <div class="contact-card">
+          <h3>Contacter l’équipe de Bodhi</h3>
+          <p>Pour poser une question, faire une suggestion ou signaler un problème, écrivez à <code>bodhi.mindfulness.app@gmail.com</code>.</p>
+          <a href="mailto:bodhi.mindfulness.app@gmail.com?subject=Assistance%20Bodhi" class="contact-btn">Écrire à l’assistance</a>
+        </div>
+      </section>
     </div>
   </main>
 
   <footer>
     <p>
-      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade">Gizlilik Politikası</a> |
-      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso">Kullanım Koşulları</a> |
-      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados">Veri Silme</a> |
-      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte">Destek</a>
+      <a href="privacy.html" data-tr="Gizlilik Politikası" data-en="Privacy Policy" data-es="Política de privacidad" data-pt="Política de privacidade" data-fr="Politique de confidentialité">Gizlilik Politikası</a> |
+      <a href="terms.html" data-tr="Kullanım Koşulları" data-en="Terms of Use" data-es="Condiciones de uso" data-pt="Termos de uso" data-fr="Conditions d’utilisation">Kullanım Koşulları</a> |
+      <a href="deletion.html" data-tr="Veri Silme" data-en="Data Deletion" data-es="Eliminación de datos" data-pt="Exclusão de dados" data-fr="Suppression des données">Veri Silme</a> |
+      <a href="support.html" data-tr="Destek" data-en="Support" data-es="Ayuda y soporte" data-pt="Ajuda e suporte" data-fr="Aide et assistance">Destek</a>
     </p>
-    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados." data-pt="© 2026 Bodhi. Todos os direitos reservados.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
+    <p style="margin-top: 8px;" data-tr="© 2026 Bodhi. Tüm hakları saklıdır." data-en="© 2026 Bodhi. All rights reserved." data-es="© 2026 Bodhi. Todos los derechos reservados." data-pt="© 2026 Bodhi. Todos os direitos reservados." data-fr="© 2026 Bodhi. Tous droits réservés.">© 2026 Bodhi. Tüm hakları saklıdır.</p>
   </footer>
 </body>
 </html>
