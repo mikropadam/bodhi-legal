@@ -1,8 +1,12 @@
 (() => {
-  const languages = new Set(['tr', 'en', 'es', 'pt', 'fr']);
+  const languages = new Set(['tr', 'en', 'es', 'pt', 'fr', 'de', 'hi']);
   const anchors = { '#english': 'en', '#espanol': 'es' };
   const normalize = tag => {
     const code = (tag || '').toLowerCase().split(/[-_]/)[0];
+    // Match the app's language, optional script and optional region for Hindi.
+    if (code === 'hi' && !/^hi(?:[-_][a-z]{4})?(?:[-_](?:[a-z]{2}|[0-9]{3}))?$/i.test(tag)) {
+      return null;
+    }
     return languages.has(code) ? code : null;
   };
 
@@ -18,7 +22,7 @@
   function setMetadata(language) {
     document.documentElement.lang = language === 'pt' ? 'pt-BR' : language;
     document.title = document.querySelector('title').dataset[language];
-    description.content = language === 'fr' ? description.dataset.descriptionFr : originalDescription;
+    description.content = description.getAttribute('data-description-' + language) || originalDescription;
   }
 
   // Loaded synchronously in the head, before any default-language body text.
@@ -44,8 +48,8 @@
 
     function setLanguage(language, updateUrl = false) {
       setMetadata(language);
-      const pickerLabel = { tr: 'Dil', en: 'Language', es: 'Idioma', pt: 'Idioma', fr: 'Langue' }[language];
-      const navigationLabel = { tr: 'Yasal sayfalar', en: 'Legal pages', es: 'Páginas legales', pt: 'Páginas legais', fr: 'Informations juridiques' }[language];
+      const pickerLabel = { tr: 'Dil', en: 'Language', es: 'Idioma', pt: 'Idioma', fr: 'Langue', de: 'Sprache', hi: 'भाषा' }[language];
+      const navigationLabel = { tr: 'Yasal sayfalar', en: 'Legal pages', es: 'Páginas legales', pt: 'Páginas legais', fr: 'Informations juridiques', de: 'Rechtliche Hinweise', hi: 'कानूनी जानकारी' }[language];
       document.querySelector('[data-language-picker]')?.setAttribute('aria-label', pickerLabel);
       document.querySelector('[data-legal-navigation]')?.setAttribute('aria-label', navigationLabel);
       document.body.querySelectorAll('[data-' + language + ']').forEach(element => {
